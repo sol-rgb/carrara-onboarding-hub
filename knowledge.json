@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-01",
+ "exported": "2026-12-02",
  "clients": [
   {
    "slug": "anthropic",
@@ -1400,7 +1400,7 @@
    "workstreams": [
     {
      "title": "Hertzcules billing app",
-     "detail": "A Databricks app for no-show and cancellation fee billing, live with Hertz's receivables team; a monthly newsletter built from its data is in mockup, and month end invoice PDFs are specced next.",
+     "detail": "A Databricks app for no-show and cancellation fee billing, live with Hertz's receivables team; the monthly newsletter is in final edits, and invoice PDFs are next.",
      "points": [
       "Billing logic tab with a SQL editor, scheduled versions and a change log",
       "Checks that set aside rebookings and rentals still out, so billing can run on the 1st",
@@ -1436,7 +1436,7 @@
     }
    ],
    "channel": "c-hertz-external",
-   "updated": "2026-11-26",
+   "updated": "2026-12-02",
    "url": "https://hub.carrara.is/clients/hertz"
   },
   {
@@ -2713,7 +2713,7 @@
     },
     {
      "title": "Talent narrative",
-     "detail": "Narrative v2 is with the founders; the founder signed off on the careers page content, and we're redesigning its use case visual.",
+     "detail": "Narrative v2 is with the founders; the careers page has its new customer visual, and we're rewriting copy on LinkedIn, JDs and outreach.",
      "points": [
       "Narrative built from founder interviews and an intake survey",
       "Candidate one pager on the product, team and interview loop, sent in confirmation emails",
@@ -2722,7 +2722,7 @@
     }
    ],
    "channel": "c-litellm",
-   "updated": "2026-12-01",
+   "updated": "2026-12-02",
    "url": "https://hub.carrara.is/clients/litellm"
   },
   {
