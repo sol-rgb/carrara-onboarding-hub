@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-02",
+ "exported": "2026-12-03",
  "clients": [
   {
    "slug": "anthropic",
@@ -91,7 +91,7 @@
    "workstreams": [
     {
      "title": "Platform talent activation",
-     "detail": "Sourcing for Platform Eng and Product roles, tracked in the Talent Activation Tracker on the channel canvas, plus network mining for Labs.",
+     "detail": "Sourcing for Platform Eng and Product roles, tracked in the Talent Activation Tracker, plus network mining for Labs and sourcing from replies to an engineer's X post.",
      "points": [
       "Mined LinkedIn and X networks, with a scored review site to rate fit",
       "Talent Activation Tracker that refreshes hourly from the three recruiting trackers",
@@ -109,10 +109,10 @@
     },
     {
      "title": "Recruiting events",
-     "detail": "Recruiting events with Anthropic's events team; the KubeCon engineer dinner and happy hour ran in Salt Lake City, and recruiters have the attendee sheet.",
+     "detail": "Recruiting events with Anthropic's events team; the KubeCon dinner and happy hour ran in Salt Lake City, and two NeurIPS events in Sydney are being prepared.",
      "points": [
       "Platform Table dinners in SF and London with Platform engineers as hosts",
-      "KubeCon engineer dinner on Nov 9 and a happy hour on Nov 10",
+      "KubeCon engineer dinner and happy hour in Salt Lake City, plus two NeurIPS events in Sydney",
       "Editable attendee sheet so recruiters can follow up after each event"
      ]
     },
@@ -136,7 +136,7 @@
     }
    ],
    "channel": "c-anthropic",
-   "updated": "2026-11-25",
+   "updated": "2026-12-03",
    "url": "https://hub.carrara.is/clients/anthropic"
   },
   {
@@ -810,10 +810,10 @@
    "workstreams": [
     {
      "title": "Hacker ski house",
-     "detail": "Planning a hacker ski house in Deer Valley; we're designing the application site and stickers for a cafe activation.",
+     "detail": "Planning a hacker ski house in Deer Valley; V1 of the application site is with Grindr's team, and stickers for a cafe activation are in design.",
      "points": [
       "Task tracker, IT and legal asks, and an events hub site that holds the event plans",
-      "Application site with an overview, FAQ and application pages, in Grindr's brand",
+      "Application site V1 in Grindr's brand, with overview, FAQ and apply pages",
       "Ski themed sticker designs with a QR code that points to the application"
      ]
     },
@@ -846,7 +846,7 @@
     }
    ],
    "channel": "p-grindr-talent-narrative",
-   "updated": "2026-12-01",
+   "updated": "2026-12-03",
    "url": "https://hub.carrara.is/clients/grindr"
   },
   {
@@ -1352,7 +1352,7 @@
      "role": "Dealer Direct lead",
      "email": "tan@carrara.is",
      "slack": "U0BG4SC977H",
-     "timezone": "Europe/Amsterdam"
+     "timezone": "Asia/Chongqing"
     },
     {
      "name": "Enzo Budasoff",
@@ -2242,11 +2242,11 @@
     },
     {
      "title": "Creative refresh",
-     "detail": "Bee Eclipse and Black Friday creative went through the client's review, and motion ads are cut for Eclipse and Frontier.",
+     "detail": "New Eclipse video and static briefs are written in Atelier and reviewed in batches before production, and AI live action skits are in progress.",
      "points": [
       "Keep, rework or pause call on every live ad, with briefs for new ones",
       "Motion video ads for Bee Eclipse and Bee Frontier, with Black Friday versions",
-      "Google search ad copy, including Black Friday headlines on competitor terms"
+      "AI live action skits for Eclipse and Frontier, one per audience"
      ]
     },
     {
@@ -2268,7 +2268,7 @@
     }
    ],
    "channel": null,
-   "updated": "2026-11-26",
+   "updated": "2026-12-03",
    "url": "https://hub.carrara.is/clients/amazon"
   },
   {
@@ -2686,7 +2686,7 @@
    "workstreams": [
     {
      "title": "Engineering hiring",
-     "detail": "Backend, performance testing, security and head of engineering searches run with LiteLLM's founders and outside agencies, plus referrals from the team's networks.",
+     "detail": "Backend, performance testing, security and head of engineering searches run with LiteLLM's founders and agencies, sourcing from team networks, the founder's X network and YC founders.",
      "points": [
       "Published JDs, plus an agency brief and one pager so partner agencies pitch roles the same way",
       "Deep research on engineers with public proof of work, now a weekly sourcing flow in LiteLLM OS",
@@ -2722,7 +2722,7 @@
     }
    ],
    "channel": "c-litellm",
-   "updated": "2026-12-02",
+   "updated": "2026-12-03",
    "url": "https://hub.carrara.is/clients/litellm"
   },
   {
@@ -3182,11 +3182,11 @@
     },
     {
      "title": "Pacing and plans",
-     "detail": "A waterfall pacing model and go-get plans set what each search needs, and network mining with Pace's teams is starting.",
+     "detail": "A waterfall pacing model and go-get plans set what each search needs, and network mining with Pace's teams has started.",
      "points": [
       "Waterfall pacing model from Ashby data, one tab per role, with pass through by source",
       "Go-get plans per role on the levers for volume, pass through and close rate",
-      "LinkedIn connection exports from Pace's GTM, Agent PM and engineering teams for network mining"
+      "Network mining books from Pace team members' connections, each with a Start here tab"
      ]
     },
     {
@@ -3200,7 +3200,7 @@
     }
    ],
    "channel": "c-pace",
-   "updated": "2026-12-01",
+   "updated": "2026-12-03",
    "url": "https://hub.carrara.is/clients/pace"
   }
  ],
@@ -4455,7 +4455,7 @@
    "title": "Coordinator",
    "email": "shayne@carrara.is",
    "slack": "U0ATMC40UJZ",
-   "timezone": "Asia/Chongqing",
+   "timezone": "America/Los_Angeles",
    "photo": "https://hub.carrara.is/people/shayne.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=shayne%40carrara.is"
@@ -4510,7 +4510,7 @@
    "title": "Operating Partner",
    "email": "tan@carrara.is",
    "slack": "U0BG4SC977H",
-   "timezone": "Europe/Amsterdam",
+   "timezone": "Asia/Chongqing",
    "photo": "https://hub.carrara.is/people/tan.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=tan%40carrara.is"
