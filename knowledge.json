@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-03",
+ "exported": "2026-12-04",
  "clients": [
   {
    "slug": "anthropic",
@@ -304,7 +304,7 @@
      "role": "Leveling and comp",
      "email": "hannah@carrara.is",
      "slack": "U0BTYGAL0DC",
-     "timezone": "America/Los_Angeles"
+     "timezone": "America/New_York"
     },
     {
      "name": "Pranavi Kethanaboyina",
@@ -437,7 +437,7 @@
      "role": "Account lead",
      "email": "sophie@carrara.is",
      "slack": "U0B17CD5VKN",
-     "timezone": "America/Buenos_Aires"
+     "timezone": "America/Santiago"
     },
     {
      "name": "Sara Hennings",
@@ -459,13 +459,6 @@
      "email": "yanel@carrara.is",
      "slack": "U09Q4PDR9BK",
      "timezone": "America/Buenos_Aires"
-    },
-    {
-     "name": "Agostina Aranda",
-     "role": "Design, signs, flags and step and repeats",
-     "email": "agostina@carrara.is",
-     "slack": "U0BH44HEMSP",
-     "timezone": "America/Argentina/Buenos_Aires"
     },
     {
      "name": "Gonz Sanchez",
@@ -688,7 +681,7 @@
      "role": "Lead",
      "email": "sam@carrara.is",
      "slack": "U060ECDCW4C",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     },
     {
      "name": "Gonz Sanchez",
@@ -776,7 +769,7 @@
      "role": "Account lead",
      "email": "sophie@carrara.is",
      "slack": "U0B17CD5VKN",
-     "timezone": "America/Buenos_Aires"
+     "timezone": "America/Santiago"
     },
     {
      "name": "Tara O'Reilly",
@@ -805,15 +798,22 @@
      "email": "yanel@carrara.is",
      "slack": "U09Q4PDR9BK",
      "timezone": "America/Buenos_Aires"
+    },
+    {
+     "name": "Romina Ideses",
+     "role": "Ski house site design",
+     "email": "romina@carrara.is",
+     "slack": "U0CHJE7P51C",
+     "timezone": "America/Buenos_Aires"
     }
    ],
    "workstreams": [
     {
      "title": "Hacker ski house",
-     "detail": "Planning a hacker ski house in Deer Valley; V1 of the application site is with Grindr's team, and stickers for a cafe activation are in design.",
+     "detail": "Planning a hacker ski house in Deer Valley; a sleeker application site with a 4 step apply flow is with Grindr's team, and stickers are in design.",
      "points": [
       "Task tracker, IT and legal asks, and an events hub site that holds the event plans",
-      "Application site V1 in Grindr's brand, with overview, FAQ and apply pages",
+      "Application site in Grindr's brand: interactive hero, challenge cards and a 4 step apply form",
       "Ski themed sticker designs with a QR code that points to the application"
      ]
     },
@@ -846,7 +846,7 @@
     }
    ],
    "channel": "p-grindr-talent-narrative",
-   "updated": "2026-12-03",
+   "updated": "2026-12-04",
    "url": "https://hub.carrara.is/clients/grindr"
   },
   {
@@ -954,13 +954,6 @@
      "email": "pranav@carrara.is",
      "slack": "U0B0R326N4C",
      "timezone": "America/Los_Angeles"
-    },
-    {
-     "name": "Agostina Aranda",
-     "role": "Ad resizes, event banners and video clips",
-     "email": "agostina@carrara.is",
-     "slack": "U0BH44HEMSP",
-     "timezone": "America/Argentina/Buenos_Aires"
     }
    ],
    "workstreams": [
@@ -2432,14 +2425,14 @@
      "role": "Engagement lead",
      "email": "sam@carrara.is",
      "slack": "U060ECDCW4C",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     },
     {
      "name": "Hannah Say",
      "role": "Plan design, modeling and plan documents",
      "email": "hannah@carrara.is",
      "slack": "U0BTYGAL0DC",
-     "timezone": "America/Los_Angeles"
+     "timezone": "America/New_York"
     },
     {
      "name": "Kenna Meyerhoff",
@@ -2803,7 +2796,7 @@
      "role": "Lead",
      "email": "sam@carrara.is",
      "slack": "U060ECDCW4C",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     },
     {
      "name": "Andrew Call",
@@ -2976,7 +2969,7 @@
      "role": "Lead and analyst",
      "email": "sam@carrara.is",
      "slack": "U060ECDCW4C",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     }
    ],
    "workstreams": [
@@ -3506,7 +3499,7 @@
      "role": "Operating Partner",
      "email": "sam@carrara.is",
      "slack": "U060ECDCW4C",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     }
    ],
    "services": [],
@@ -3753,7 +3746,7 @@
      "role": "Operating Partner",
      "email": "sam@carrara.is",
      "slack": "U060ECDCW4C",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     }
    ],
    "services": [],
@@ -3767,17 +3760,6 @@
   }
  ],
  "people": [
-  {
-   "id": "agostina",
-   "name": "Agostina Aranda",
-   "title": "Freelance Designer",
-   "email": "agostina@carrara.is",
-   "slack": "U0BH44HEMSP",
-   "timezone": "America/Argentina/Buenos_Aires",
-   "photo": "https://hub.carrara.is/people/agostina.jpg",
-   "linkedin": null,
-   "url": "https://hub.carrara.is/people?person=agostina%40carrara.is"
-  },
   {
    "id": "ali",
    "name": "Ali Horowitz",
@@ -4070,7 +4052,7 @@
    "title": "Operating Partner",
    "email": "hannah@carrara.is",
    "slack": "U0BTYGAL0DC",
-   "timezone": "America/Los_Angeles",
+   "timezone": "America/New_York",
    "photo": "https://hub.carrara.is/people/hannah.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=hannah%40carrara.is"
@@ -4411,7 +4393,7 @@
    "title": "Operating Partner",
    "email": "sam@carrara.is",
    "slack": "U060ECDCW4C",
-   "timezone": "America/Chicago",
+   "timezone": "America/New_York",
    "photo": "https://hub.carrara.is/people/sam.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=sam%40carrara.is"
@@ -4455,7 +4437,7 @@
    "title": "Coordinator",
    "email": "shayne@carrara.is",
    "slack": "U0ATMC40UJZ",
-   "timezone": "America/Los_Angeles",
+   "timezone": "Asia/Chongqing",
    "photo": "https://hub.carrara.is/people/shayne.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=shayne%40carrara.is"
@@ -4488,7 +4470,7 @@
    "title": "GTM Partner",
    "email": "sophie@carrara.is",
    "slack": "U0B17CD5VKN",
-   "timezone": "America/Buenos_Aires",
+   "timezone": "America/Santiago",
    "photo": "https://hub.carrara.is/people/soph.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=sophie%40carrara.is"
