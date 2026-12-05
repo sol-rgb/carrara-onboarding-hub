@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-04",
+ "exported": "2026-12-05",
  "clients": [
   {
    "slug": "anthropic",
@@ -290,14 +290,14 @@
      "role": "Account co-lead, GTM, talent and comp",
      "email": "tina@carrara.is",
      "slack": "U07ERRXB2LA",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     },
     {
      "name": "Katie Roe",
      "role": "People ops lead, review tool and HRIS",
      "email": "katie@carrara.is",
      "slack": "U093W3WSNMN",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     },
     {
      "name": "Hannah Say",
@@ -353,7 +353,7 @@
      "role": "Recruiting",
      "email": "arthur@carrara.is",
      "slack": "U04ARESMB1T",
-     "timezone": "America/Los_Angeles"
+     "timezone": "America/New_York"
     },
     {
      "name": "Maggie Stout",
@@ -1331,7 +1331,7 @@
      "role": "Transporters ops and bizops",
      "email": "calvin@carrara.is",
      "slack": "U0B7CSVRALW",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     },
     {
      "name": "Nic Touron",
@@ -1345,7 +1345,7 @@
      "role": "Dealer Direct lead",
      "email": "tan@carrara.is",
      "slack": "U0BG4SC977H",
-     "timezone": "Asia/Chongqing"
+     "timezone": "Asia/Bangkok"
     },
     {
      "name": "Enzo Budasoff",
@@ -1633,7 +1633,7 @@
      "role": "Team",
      "email": "katie@carrara.is",
      "slack": "U093W3WSNMN",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     },
     {
      "name": "Sol Silbenberg",
@@ -1780,7 +1780,7 @@
      "role": "Recruiting systems and data",
      "email": "austin@carrara.is",
      "slack": "U05FMQS5547",
-     "timezone": "America/Los_Angeles"
+     "timezone": "America/New_York"
     },
     {
      "name": "Maggie Stout",
@@ -2034,7 +2034,7 @@
    "slug": "polymarket",
    "name": "Polymarket",
    "hubName": "Polymarket",
-   "status": "active",
+   "status": "past",
    "oneLiner": "People tools and embedded recruiting for Polymarket's People and talent teams.",
    "about": "We build internal people tools for Polymarket, covering performance reviews, org health and offboarding, now running on the client's intranet. Carrara recruiters also work inside the talent team on open roles, with sourcing and scheduling support.",
    "practices": [
@@ -2063,14 +2063,14 @@
      "role": "People ops lead",
      "email": "tina@carrara.is",
      "slack": "U07ERRXB2LA",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     },
     {
      "name": "Katie Roe",
      "role": "People ops lead, performance and people product",
      "email": "katie@carrara.is",
      "slack": "U093W3WSNMN",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     },
     {
      "name": "Jim Ji",
@@ -2197,7 +2197,7 @@
      "role": "Operating plan model",
      "email": "katie@carrara.is",
      "slack": "U093W3WSNMN",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     },
     {
      "name": "Chris Gonzalez",
@@ -2550,7 +2550,7 @@
      "role": "People automations",
      "email": "katie@carrara.is",
      "slack": "U093W3WSNMN",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     },
     {
      "name": "Roohi Ahuja",
@@ -3304,7 +3304,6 @@
     "Alpha School",
     "Forus",
     "January",
-    "Polymarket",
     "Exponential Energy",
     "LiteLLM",
     "Poetic",
@@ -3492,7 +3491,7 @@
      "role": "Managing Partner",
      "email": "arthur@carrara.is",
      "slack": "U04ARESMB1T",
-     "timezone": "America/Los_Angeles"
+     "timezone": "America/New_York"
     },
     {
      "name": "Sam Blumenthal",
@@ -3550,7 +3549,7 @@
      "role": "Partner",
      "email": "tina@carrara.is",
      "slack": "U07ERRXB2LA",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     }
    ],
    "services": [
@@ -3569,7 +3568,6 @@
    ],
    "clients": [
     "Modal Labs",
-    "Polymarket",
     "Riviera Partners",
     "Fundamental Technologies",
     "Canopy Labs"
@@ -3821,7 +3819,7 @@
    "title": "Managing Partner",
    "email": "arthur@carrara.is",
    "slack": "U04ARESMB1T",
-   "timezone": "America/Los_Angeles",
+   "timezone": "America/New_York",
    "photo": "https://hub.carrara.is/people/arthur.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=arthur%40carrara.is"
@@ -3832,7 +3830,7 @@
    "title": "Operating Partner",
    "email": "austin@carrara.is",
    "slack": "U05FMQS5547",
-   "timezone": "America/Los_Angeles",
+   "timezone": "America/New_York",
    "photo": "https://hub.carrara.is/people/austin.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=austin%40carrara.is"
@@ -3898,7 +3896,7 @@
    "title": "Operating Partner",
    "email": "calvin@carrara.is",
    "slack": "U0B7CSVRALW",
-   "timezone": "America/Chicago",
+   "timezone": "America/New_York",
    "photo": "https://hub.carrara.is/people/calvin.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=calvin%40carrara.is"
@@ -4151,7 +4149,7 @@
    "title": "Operating Partner",
    "email": "katie@carrara.is",
    "slack": "U093W3WSNMN",
-   "timezone": "America/Chicago",
+   "timezone": "America/New_York",
    "photo": "https://hub.carrara.is/people/katie.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=katie%40carrara.is"
@@ -4492,7 +4490,7 @@
    "title": "Operating Partner",
    "email": "tan@carrara.is",
    "slack": "U0BG4SC977H",
-   "timezone": "Asia/Chongqing",
+   "timezone": "Asia/Bangkok",
    "photo": "https://hub.carrara.is/people/tan.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=tan%40carrara.is"
@@ -4536,7 +4534,7 @@
    "title": "Partner",
    "email": "tina@carrara.is",
    "slack": "U07ERRXB2LA",
-   "timezone": "America/Chicago",
+   "timezone": "America/New_York",
    "photo": "https://hub.carrara.is/people/tina.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=tina%40carrara.is"
@@ -4699,12 +4697,34 @@
    "id": "ed",
    "name": "Ed Lyndt",
    "title": "M&A",
+   "email": "ed@carrara.is",
+   "slack": "U0CNLGEPE3D",
+   "timezone": null,
+   "photo": "https://hub.carrara.is/people/ed.jpg",
+   "linkedin": null,
+   "url": "https://hub.carrara.is/people?person=ed%40carrara.is"
+  },
+  {
+   "id": "alisa",
+   "name": "Alisa Ng",
+   "title": "Operating Partner",
    "email": null,
    "slack": null,
    "timezone": null,
    "photo": null,
    "linkedin": null,
-   "url": "https://hub.carrara.is/people?person=ed"
+   "url": "https://hub.carrara.is/people?person=alisa"
+  },
+  {
+   "id": "angie",
+   "name": "Angie de los Angeles Bortulé",
+   "title": "Recruiter",
+   "email": null,
+   "slack": null,
+   "timezone": null,
+   "photo": null,
+   "linkedin": null,
+   "url": "https://hub.carrara.is/people?person=angie"
   }
  ]
 }
