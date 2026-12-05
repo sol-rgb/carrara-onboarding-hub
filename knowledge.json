@@ -810,11 +810,11 @@
    "workstreams": [
     {
      "title": "Hacker ski house",
-     "detail": "Planning a hacker ski house in Deer Valley; a sleeker application site with a 4 step apply flow is with Grindr's team, and stickers are in design.",
+     "detail": "Planning a hacker ski house in Deer Valley; the application site, form and candidate emails are with Grindr's team, and stickers are in design.",
      "points": [
       "Task tracker, IT and legal asks, and an events hub site that holds the event plans",
-      "Application site in Grindr's brand: interactive hero, challenge cards and a 4 step apply form",
-      "Ski themed sticker designs with a QR code that points to the application"
+      "Application site and form in Grindr's brand, with an applications sheet that tracks review status",
+      "Candidate emails for received, selected and not selected, plus a page to confirm a spot"
      ]
     },
     {
@@ -846,7 +846,7 @@
     }
    ],
    "channel": "p-grindr-talent-narrative",
-   "updated": "2026-12-04",
+   "updated": "2026-12-05",
    "url": "https://hub.carrara.is/clients/grindr"
   },
   {
@@ -888,12 +888,15 @@
    "workstreams": [
     {
      "title": "Ads platform",
-     "detail": "Rebuilding Grindr's self serve ads platform since July 2026.",
-     "points": []
+     "detail": "Rebuilding Grindr's self serve ads platform; open questions with the client are closed and in-product testing is next.",
+     "points": [
+      "First build scoped with Grindr's ads team: billing, moderation and video ad formats",
+      "Weekly build sessions with Grindr's ads stakeholders"
+     ]
     }
    ],
    "channel": "c-grindr-ads",
-   "updated": "2026-10-13",
+   "updated": "2026-12-05",
    "url": "https://hub.carrara.is/clients/grindr-ads"
   },
   {
@@ -959,7 +962,7 @@
    "workstreams": [
     {
      "title": "Paid media",
-     "detail": "We work on Meta with cfo.ai's team, reading results each week and calling which ads to scale; a fractional CFO lead form campaign runs on Meta, LinkedIn ads start next week, and the X and pLTV tests are paused.",
+     "detail": "We work on Meta with cfo.ai's team, reading results each week and calling which ads to scale; a fractional CFO lead form campaign runs on Meta, LinkedIn ads are live for the webinar, and the X and pLTV tests are paused.",
      "points": [
       "Meta account restructured into scale, testing and retargeting campaigns",
       "Weekly call on which ads to keep, promote, remix or pause",
@@ -1004,7 +1007,7 @@
     }
    ],
    "channel": "c-cfo-ai",
-   "updated": "2026-11-26",
+   "updated": "2026-12-05",
    "url": "https://hub.carrara.is/clients/runway"
   },
   {
@@ -1067,7 +1070,7 @@
    "workstreams": [
     {
      "title": "Engineering research",
-     "detail": "Research for a new engineering profile: the research hub now has pattern cards and a People view of starred leads, walked through with the client live on Nov 16.",
+     "detail": "Research for new engineering profiles in the research hub, with pattern cards and a People view of starred leads; machinist research is the next priority.",
      "points": [
       "Research hub of people, companies, labs and papers, with role scores and a search assistant",
       "Pattern cards on where people in the field trained and went, each linked to top tier people",
@@ -1112,7 +1115,7 @@
     }
    ],
    "channel": "c-source-foundry",
-   "updated": "2026-12-01",
+   "updated": "2026-12-05",
    "url": "https://hub.carrara.is/clients/source-foundry"
   },
   {
@@ -1388,12 +1391,19 @@
      "email": "yanel@carrara.is",
      "slack": "U09Q4PDR9BK",
      "timezone": "America/Buenos_Aires"
+    },
+    {
+     "name": "Simon Viet",
+     "role": "Hertzcules engineering",
+     "email": "simon.viet@carrara.is",
+     "slack": "U0CA1D2924U",
+     "timezone": null
     }
    ],
    "workstreams": [
     {
      "title": "Hertzcules billing app",
-     "detail": "A Databricks app for no-show and cancellation fee billing, live with Hertz's receivables team; the monthly newsletter is in final edits, and invoice PDFs are next.",
+     "detail": "A Databricks app for no-show and cancellation fee billing, live with Hertz's receivables team; November US billing ran in it.",
      "points": [
       "Billing logic tab with a SQL editor, scheduled versions and a change log",
       "Checks that set aside rebookings and rentals still out, so billing can run on the 1st",
@@ -1429,7 +1439,7 @@
     }
    ],
    "channel": "c-hertz-external",
-   "updated": "2026-12-02",
+   "updated": "2026-12-05",
    "url": "https://hub.carrara.is/clients/hertz"
   },
   {
@@ -1919,51 +1929,51 @@
    "team": [
     {
      "name": "Bec Bliss",
-     "role": "Client owner",
+     "role": "Partner and account lead",
      "email": "bec@carrara.is",
      "slack": "U0BTYH2PH8E",
      "timezone": "America/New_York"
     },
     {
      "name": "Brandon Taleisnik",
-     "role": "Account lead",
+     "role": "Account manager",
      "email": "brandon@carrara.is",
      "slack": "U07JH8MAM7G",
      "timezone": "America/Los_Angeles"
     },
     {
      "name": "Drew Koloski",
-     "role": "Recruiter, Product and Sr. SWE",
+     "role": "Recruiter, PM and SWE",
      "email": "drew@carrara.is",
      "slack": "U0BEA903P1P",
      "timezone": "America/New_York"
     },
     {
      "name": "Katie Nguyen",
-     "role": "Recruiter, Analytics Eng and Security",
+     "role": "Recruiter, Analytics Eng and SWE",
      "email": "katie.nguyen@carrara.is",
      "slack": "U0A9W0XL7R8",
      "timezone": "America/Los_Angeles"
-    },
-    {
-     "name": "Tenzing Bhutia",
-     "role": "Recruiter, Head of Security Eng",
-     "email": "tenzing@carrara.is",
-     "slack": "U0B9LHU8KEW",
-     "timezone": "America/New_York"
-    },
-    {
-     "name": "Justin Colsky",
-     "role": "Recruiter, Sr. Security Eng",
-     "email": "justin@carrara.is",
-     "slack": "U062N4MN5DE",
-     "timezone": "America/Chicago"
     },
     {
      "name": "Ali Horowitz",
      "role": "Recruiter, S&O and Chief of Staff",
      "email": "ali@carrara.is",
      "slack": "U095Q8GNAJ1",
+     "timezone": "America/New_York"
+    },
+    {
+     "name": "Justin Colsky",
+     "role": "Recruiter, Security",
+     "email": "justin@carrara.is",
+     "slack": "U062N4MN5DE",
+     "timezone": "America/Chicago"
+    },
+    {
+     "name": "Tenzing Bhutia",
+     "role": "Recruiter, Security",
+     "email": "tenzing@carrara.is",
+     "slack": "U0B9LHU8KEW",
      "timezone": "America/New_York"
     },
     {
@@ -1991,43 +2001,51 @@
    "workstreams": [
     {
      "title": "Engineering and G&A recruiting",
-     "detail": "Engineering, product and chief of staff searches are active, with a funnel review alongside the engineering leads.",
+     "detail": "SWE, security, PM, analytics engineering, chief of staff and S&O searches are active.",
      "points": [
-      "Funnel review with engineering leads and a hiring manager outreach pilot agreed",
-      "SWE loop with coding up front, and a senior security loop with earlier hiring manager signal",
+      "Funnel review with engineering leads and a hiring manager outreach pilot",
       "Candidate pitch decks refreshed for every open engineering role"
      ]
     },
     {
      "title": "In-house team handoff",
-     "detail": "We're onboarding January's in-house recruiting team, with onboarding sessions done and shadowing next.",
+     "detail": "January's recruiters now take new security screens and are shadowing the SWE, S&O and PM searches.",
      "points": [
-      "Onboarding plan and sessions for January's in-house recruiters",
+      "Onboarding sessions, then shadowing before the in-house recruiters own a search",
       "Warm candidate nurture list so the in-house team keeps relationships going",
-      "Build prompts so the team can recreate the dashboards and calculator"
+      "Build prompts so the team can rebuild the dashboards and capacity tool"
      ]
     },
     {
-     "title": "Recruiting analytics",
-     "detail": "The recruiting metrics dashboard is shared with January's team, and a sourcing dashboard and capacity calculator are built.",
+     "title": "Hiring process and calibration",
+     "detail": "Each team's hiring needs and doc owners went to the EM recruiting sync, alongside the redesigned interview loops.",
+     "points": [
+      "SWE loop with coding up front, and a senior security loop with earlier hiring manager signal",
+      "Recruiter screen moved to a project example question after calibration with the EMs",
+      "Hiring needs doc with roles, levels and an owner per team for the EM sync"
+     ]
+    },
+    {
+     "title": "Recruiting coordination",
+     "detail": "Coordinators work from an updated scheduling SOP, and the recruiting coordinator search has its interview stages built.",
+     "points": [
+      "Scheduling SOP for the coordinators",
+      "Interview stages built for the recruiting coordinator search",
+      "Candidate role guides: one Google Deck that feeds a prep PDF per role"
+     ]
+    },
+    {
+     "title": "Recruiting analytics and tools",
+     "detail": "The metrics and sourcing dashboards are in use, and the capacity tool is shared with January's recruiters to plan role load.",
      "points": [
       "Recruiting metrics dashboard with Ashby funnel, scorecard and team views, for January to own",
-      "Sourcing dashboard of weekly sourcing against target and pipeline by role",
-      "Capacity calculator that plans recruiter workload by role"
-     ]
-    },
-    {
-     "title": "Screening and scoring",
-     "detail": "Applicant scoring and daily Claude screen prep run for recruiters, and the recruiter screen now asks for a project example.",
-     "points": [
-      "Scoring that ranks each role's applicants into a swipe deck, best first",
-      "Claude task that pulls the day's screens from the calendar and Ashby into one view",
-      "Recruiter screen moved to a project example question after calibration with the EMs"
+      "Capacity tool showing screens per week and hours per recruiter, as a signal, not a target",
+      "Applicant scoring into a swipe deck, and daily Claude screen prep from calendar and Ashby"
      ]
     }
    ],
    "channel": null,
-   "updated": "2026-11-21",
+   "updated": "2026-12-05",
    "url": "https://hub.carrara.is/clients/january"
   },
   {
