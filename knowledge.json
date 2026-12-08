@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-07",
+ "exported": "2026-12-08",
  "clients": [
   {
    "slug": "anthropic",
@@ -179,7 +179,7 @@
      "role": "Coordination, Ashby and network mining",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/New_York"
+     "timezone": "America/Los_Angeles"
     },
     {
      "name": "Giovanna Borgiotti",
@@ -339,7 +339,7 @@
      "role": "Hiring playbooks, enablement and agencies",
      "email": "mary@carrara.is",
      "slack": "U09E9QHNFDH",
-     "timezone": "America/New_York"
+     "timezone": "America/Los_Angeles"
     },
     {
      "name": "Justin Colsky",
@@ -360,7 +360,7 @@
      "role": "Recruiting",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/New_York"
+     "timezone": "America/Los_Angeles"
     }
    ],
    "workstreams": [
@@ -576,7 +576,7 @@
      "role": "GTM sourcing, JDs, market maps and agencies",
      "email": "mary@carrara.is",
      "slack": "U09E9QHNFDH",
-     "timezone": "America/New_York"
+     "timezone": "America/Los_Angeles"
     },
     {
      "name": "Pranav Mutatkar",
@@ -801,7 +801,7 @@
     },
     {
      "name": "Romina Ideses",
-     "role": "Ski house site design",
+     "role": "Ski house site and campaign asset design",
      "email": "romina@carrara.is",
      "slack": "U0CHJE7P51C",
      "timezone": "America/Buenos_Aires"
@@ -810,11 +810,11 @@
    "workstreams": [
     {
      "title": "Hacker ski house",
-     "detail": "Planning a hacker ski house in Deer Valley; the application site, form and candidate emails are with Grindr's team, and stickers are in design.",
+     "detail": "Planning a hacker ski house in Deer Valley; the application site is set to move to a Grindr subdomain, and the invite emails, stickers and social images are with Grindr's team.",
      "points": [
       "Task tracker, IT and legal asks, and an events hub site that holds the event plans",
-      "Application site and form in Grindr's brand, with an applications sheet that tracks review status",
-      "Candidate emails for received, selected and not selected, plus a page to confirm a spot"
+      "Application site and form in Grindr's brand, with an applications sheet and candidate emails",
+      "Campaign assets: invite email headers, QR stickers and \"I applied\" social images"
      ]
     },
     {
@@ -846,7 +846,7 @@
     }
    ],
    "channel": "p-grindr-talent-narrative",
-   "updated": "2026-12-05",
+   "updated": "2026-12-08",
    "url": "https://hub.carrara.is/clients/grindr"
   },
   {
@@ -875,7 +875,7 @@
      "role": "Lead",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "Australia/Canberra"
+     "timezone": "America/Los_Angeles"
     },
     {
      "name": "Nic Touron",
@@ -953,7 +953,7 @@
     },
     {
      "name": "Pranav Mutatkar",
-     "role": "Creative briefs, event copy, content docs and network lists",
+     "role": "Creative briefs, event copy, case studies, content docs and network lists",
      "email": "pranav@carrara.is",
      "slack": "U0B0R326N4C",
      "timezone": "America/Los_Angeles"
@@ -988,12 +988,12 @@
      ]
     },
     {
-     "title": "Messaging and research",
-     "detail": "Customer research that feeds the messaging guide and every brief, now adding a persona framework.",
+     "title": "Messaging and content",
+     "detail": "Customer research feeds the messaging guide and every brief, and a customer stories page template is ready for cfo.ai's review.",
      "points": [
       "Analysis of thousands of user session posts, sorted into five core use cases",
-      "Proof library of source linked customer examples",
-      "Messaging guide tying personas and angles to the core benefits"
+      "Messaging guide tying personas, angles and a proof library to the core benefits",
+      "Customer stories page with a template per story that leads with what the customer automated"
      ]
     },
     {
@@ -1007,7 +1007,7 @@
     }
    ],
    "channel": "c-cfo-ai",
-   "updated": "2026-12-05",
+   "updated": "2026-12-08",
    "url": "https://hub.carrara.is/clients/runway"
   },
   {
@@ -1151,7 +1151,7 @@
      "role": "Leadership",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "Australia/Canberra"
+     "timezone": "America/Los_Angeles"
     },
     {
      "name": "Eric Fernandez",
@@ -1327,7 +1327,7 @@
      "role": "Engagement lead",
      "email": "daniel@carrara.is",
      "slack": "U08TKMZG083",
-     "timezone": "Asia/Bangkok"
+     "timezone": "Australia/Perth"
     },
     {
      "name": "Calvin Li",
@@ -1362,14 +1362,14 @@
      "role": "Builds Hertzcules, Jarvis and the collections tracker",
      "email": "bryan@carrara.is",
      "slack": "U0AM63JBAK1",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Heath Jamieson",
      "role": "Transporters setup",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "Australia/Canberra"
+     "timezone": "America/Los_Angeles"
     },
     {
      "name": "Kim Hackmann",
@@ -1403,11 +1403,11 @@
    "workstreams": [
     {
      "title": "Hertzcules billing app",
-     "detail": "A Databricks app for no-show and cancellation fee billing, live with Hertz's receivables team; November US billing ran in it.",
+     "detail": "A Databricks app for no-show and cancellation fee billing, live with Hertz's receivables team; it now shows US books only.",
      "points": [
       "Billing logic tab with a SQL editor, scheduled versions and a change log",
       "Checks that set aside rebookings and rentals still out, so billing can run on the 1st",
-      "Payment tracker export, month grouping, report upload and a 2025 billing and recovery dashboard"
+      "Payment tracker export, monthly report upload to Mobius and invoices grouped by master account"
      ]
     },
     {
@@ -1439,7 +1439,7 @@
     }
    ],
    "channel": "c-hertz-external",
-   "updated": "2026-12-05",
+   "updated": "2026-12-08",
    "url": "https://hub.carrara.is/clients/hertz"
   },
   {
@@ -1476,7 +1476,7 @@
      "role": "Account lead",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "Australia/Canberra"
+     "timezone": "America/Los_Angeles"
     },
     {
      "name": "Ben Munns",
@@ -1490,7 +1490,7 @@
      "role": "Growth lead",
      "email": "nathan@carrara.is",
      "slack": "U0BHHPR030E",
-     "timezone": "America/Los_Angeles"
+     "timezone": "America/New_York"
     },
     {
      "name": "Sara Hennings",
@@ -1504,7 +1504,7 @@
      "role": "Product lead, community app and Founders Weekend",
      "email": "bryan@carrara.is",
      "slack": "U0AM63JBAK1",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Ky Tomita",
@@ -1709,7 +1709,7 @@
      "role": "Events, outreach and pipeline reporting",
      "email": "mary@carrara.is",
      "slack": "U09E9QHNFDH",
-     "timezone": "America/New_York"
+     "timezone": "America/Los_Angeles"
     },
     {
      "name": "Jenna Caminiti",
@@ -1790,14 +1790,14 @@
      "role": "Recruiting systems and data",
      "email": "austin@carrara.is",
      "slack": "U05FMQS5547",
-     "timezone": "America/Los_Angeles"
+     "timezone": "America/New_York"
     },
     {
      "name": "Maggie Stout",
      "role": "Recruiting ops and tools",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/New_York"
+     "timezone": "America/Los_Angeles"
     },
     {
      "name": "Leonardo Lopes",
@@ -1825,7 +1825,7 @@
      "role": "Recruiter, marketing",
      "email": "greg@carrara.is",
      "slack": "U0B0QPZKDV2",
-     "timezone": "America/New_York"
+     "timezone": "America/Chicago"
     },
     {
      "name": "Mackenzie Robinson",
@@ -2208,7 +2208,7 @@
      "role": "Account lead",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "Australia/Canberra"
+     "timezone": "America/Los_Angeles"
     },
     {
      "name": "Katie Roe",
@@ -2582,7 +2582,7 @@
      "role": "Pre-boarding support",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/New_York"
+     "timezone": "America/Los_Angeles"
     },
     {
      "name": "Kenna Meyerhoff",
@@ -2715,11 +2715,11 @@
     },
     {
      "title": "Ashby and postings",
-     "detail": "We post LiteLLM's jobs in Ashby and keep the pipeline clean, with the security searches now in two roles.",
+     "detail": "We write and post LiteLLM's jobs in Ashby and keep the pipeline clean; new Solutions Engineer and Recruiter roles are now live.",
      "points": [
       "Senior and staff backend engineer roles posted into one backend pipeline",
       "Security pipelines merged into two roles: Security Engineer and Detection and Response",
-      "Head of CS role posted, and stale and low tier applicants archived"
+      "New Solutions Engineer and Recruiter JDs posted, and the TAM role made public"
      ]
     },
     {
@@ -2733,7 +2733,7 @@
     }
    ],
    "channel": "c-litellm",
-   "updated": "2026-12-03",
+   "updated": "2026-12-08",
    "url": "https://hub.carrara.is/clients/litellm"
   },
   {
@@ -3132,7 +3132,7 @@
      "role": "Product Engineering recruiting",
      "email": "greg@carrara.is",
      "slack": "U0B0QPZKDV2",
-     "timezone": "America/New_York"
+     "timezone": "America/Chicago"
     },
     {
      "name": "Hallie Slamowitz",
@@ -3627,7 +3627,7 @@
      "role": "Partner",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "Australia/Canberra"
+     "timezone": "America/Los_Angeles"
     }
    ],
    "services": [],
@@ -3685,7 +3685,7 @@
      "role": "Partner",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "Australia/Canberra"
+     "timezone": "America/Los_Angeles"
     }
    ],
    "services": [
@@ -3748,14 +3748,14 @@
      "role": "Partner",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "Australia/Canberra"
+     "timezone": "America/Los_Angeles"
     },
     {
      "name": "Dan Sia",
      "role": "Partner",
      "email": "daniel@carrara.is",
      "slack": "U08TKMZG083",
-     "timezone": "Asia/Bangkok"
+     "timezone": "Australia/Perth"
     },
     {
      "name": "Sam Blumenthal",
@@ -3848,7 +3848,7 @@
    "title": "Operating Partner",
    "email": "austin@carrara.is",
    "slack": "U05FMQS5547",
-   "timezone": "America/Los_Angeles",
+   "timezone": "America/New_York",
    "photo": "https://hub.carrara.is/people/austin.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=austin%40carrara.is"
@@ -3903,7 +3903,7 @@
    "title": "Product Partner",
    "email": "bryan@carrara.is",
    "slack": "U0AM63JBAK1",
-   "timezone": "America/Los_Angeles",
+   "timezone": "Australia/Canberra",
    "photo": "https://hub.carrara.is/people/bryan.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=bryan%40carrara.is"
@@ -3958,7 +3958,7 @@
    "title": "Partner",
    "email": "daniel@carrara.is",
    "slack": "U08TKMZG083",
-   "timezone": "Asia/Bangkok",
+   "timezone": "Australia/Perth",
    "photo": "https://hub.carrara.is/people/dan.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=daniel%40carrara.is"
@@ -4046,7 +4046,7 @@
    "title": "Talent Partner",
    "email": "greg@carrara.is",
    "slack": "U0B0QPZKDV2",
-   "timezone": "America/New_York",
+   "timezone": "America/Chicago",
    "photo": "https://hub.carrara.is/people/greg.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=greg%40carrara.is"
@@ -4090,7 +4090,7 @@
    "title": "Partner",
    "email": "heath@carrara.is",
    "slack": "U066H6LQC8M",
-   "timezone": "Australia/Canberra",
+   "timezone": "America/Los_Angeles",
    "photo": "https://hub.carrara.is/people/heath.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=heath%40carrara.is"
@@ -4266,7 +4266,7 @@
    "title": "Talent Operations",
    "email": "maggie@carrara.is",
    "slack": "U0A88MMCL4T",
-   "timezone": "America/New_York",
+   "timezone": "America/Los_Angeles",
    "photo": "https://hub.carrara.is/people/maggie.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=maggie%40carrara.is"
@@ -4288,7 +4288,7 @@
    "title": "Operating Partner",
    "email": "mary@carrara.is",
    "slack": "U09E9QHNFDH",
-   "timezone": "America/New_York",
+   "timezone": "America/Los_Angeles",
    "photo": "https://hub.carrara.is/people/mary.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=mary%40carrara.is"
@@ -4310,7 +4310,7 @@
    "title": "Operating Partner",
    "email": "nathan@carrara.is",
    "slack": "U0BHHPR030E",
-   "timezone": "America/Los_Angeles",
+   "timezone": "America/New_York",
    "photo": "https://hub.carrara.is/people/nathan.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=nathan%40carrara.is"
@@ -4453,7 +4453,7 @@
    "title": "Coordinator",
    "email": "shayne@carrara.is",
    "slack": "U0ATMC40UJZ",
-   "timezone": "Asia/Chongqing",
+   "timezone": "America/Los_Angeles",
    "photo": "https://hub.carrara.is/people/shayne.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=shayne%40carrara.is"
@@ -4668,17 +4668,6 @@
    "url": "https://hub.carrara.is/people?person=urja%40carrara.is"
   },
   {
-   "id": "vasudha",
-   "name": "Vasudha Pande",
-   "title": "Freelancer",
-   "email": null,
-   "slack": null,
-   "timezone": null,
-   "photo": null,
-   "linkedin": null,
-   "url": "https://hub.carrara.is/people?person=vasudha"
-  },
-  {
    "id": "argentina",
    "name": "Argentina Venture Buyout LLC",
    "title": "Agency Partner",
@@ -4737,12 +4726,12 @@
    "id": "angie",
    "name": "Angie de los Angeles Bortulé",
    "title": "Recruiter",
-   "email": null,
+   "email": "angie@carrara.is",
    "slack": null,
    "timezone": null,
    "photo": null,
    "linkedin": null,
-   "url": "https://hub.carrara.is/people?person=angie"
+   "url": "https://hub.carrara.is/people?person=angie%40carrara.is"
   }
  ]
 }
