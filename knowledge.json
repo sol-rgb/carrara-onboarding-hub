@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-08",
+ "exported": "2026-12-09",
  "clients": [
   {
    "slug": "anthropic",
@@ -810,7 +810,7 @@
    "workstreams": [
     {
      "title": "Hacker ski house",
-     "detail": "Planning a hacker ski house in Deer Valley; the application site is set to move to a Grindr subdomain, and the invite emails, stickers and social images are with Grindr's team.",
+     "detail": "Planning a hacker ski house in Deer Valley; the application site is on a Grindr subdomain with the final legal and site copy, and the campaign assets are final.",
      "points": [
       "Task tracker, IT and legal asks, and an events hub site that holds the event plans",
       "Application site and form in Grindr's brand, with an applications sheet and candidate emails",
@@ -846,7 +846,7 @@
     }
    ],
    "channel": "p-grindr-talent-narrative",
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "url": "https://hub.carrara.is/clients/grindr"
   },
   {
@@ -875,7 +875,7 @@
      "role": "Lead",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Nic Touron",
@@ -1151,7 +1151,7 @@
      "role": "Leadership",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Eric Fernandez",
@@ -1348,7 +1348,7 @@
      "role": "Dealer Direct lead",
      "email": "tan@carrara.is",
      "slack": "U0BG4SC977H",
-     "timezone": "Europe/Amsterdam"
+     "timezone": "Asia/Tokyo"
     },
     {
      "name": "Enzo Budasoff",
@@ -1369,7 +1369,7 @@
      "role": "Transporters setup",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Kim Hackmann",
@@ -1476,7 +1476,7 @@
      "role": "Account lead",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Ben Munns",
@@ -1895,15 +1895,16 @@
     },
     {
      "title": "Interview support",
-     "detail": "Shared tools for interviewers and recruiters, both live.",
+     "detail": "Shared tools for interviewers and recruiters, all live, now including alerts in TalentOS.",
      "points": [
       "Engineering interviewer load dashboard",
-      "Candidate FAQ doc with role specific screen FAQs for recruiters"
+      "Candidate FAQ doc with role specific screen FAQs for recruiters",
+      "TalentOS alerts, starting with a Slack list of overdue scorecards by role"
      ]
     }
    ],
    "channel": null,
-   "updated": "2026-10-31",
+   "updated": "2026-12-09",
    "url": "https://hub.carrara.is/clients/forus"
   },
   {
@@ -2208,7 +2209,7 @@
      "role": "Account lead",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Katie Roe",
@@ -3193,7 +3194,7 @@
     },
     {
      "title": "Pacing and plans",
-     "detail": "A waterfall pacing model and go-get plans set what each search needs, and network mining with Pace's teams has started.",
+     "detail": "A waterfall pacing model and go-get plans set what each search needs, and Referral Motion sessions with Pace's teams are running.",
      "points": [
       "Waterfall pacing model from Ashby data, one tab per role, with pass through by source",
       "Go-get plans per role on the levers for volume, pass through and close rate",
@@ -3211,7 +3212,7 @@
     }
    ],
    "channel": "c-pace",
-   "updated": "2026-12-03",
+   "updated": "2026-12-09",
    "url": "https://hub.carrara.is/clients/pace"
   }
  ],
@@ -3627,7 +3628,7 @@
      "role": "Partner",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     }
    ],
    "services": [],
@@ -3685,7 +3686,7 @@
      "role": "Partner",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     }
    ],
    "services": [
@@ -3748,7 +3749,7 @@
      "role": "Partner",
      "email": "heath@carrara.is",
      "slack": "U066H6LQC8M",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Dan Sia",
@@ -4090,7 +4091,7 @@
    "title": "Partner",
    "email": "heath@carrara.is",
    "slack": "U066H6LQC8M",
-   "timezone": "America/Los_Angeles",
+   "timezone": "Australia/Canberra",
    "photo": "https://hub.carrara.is/people/heath.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=heath%40carrara.is"
@@ -4508,7 +4509,7 @@
    "title": "Operating Partner",
    "email": "tan@carrara.is",
    "slack": "U0BG4SC977H",
-   "timezone": "Europe/Amsterdam",
+   "timezone": "Asia/Tokyo",
    "photo": "https://hub.carrara.is/people/tan.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=tan%40carrara.is"
@@ -4602,17 +4603,6 @@
    "url": "https://hub.carrara.is/people?person=karishma%40carrara.is"
   },
   {
-   "id": "aman",
-   "name": "Aman Jain",
-   "title": "Contractor",
-   "email": "aman@carrara.is",
-   "slack": "U0BL4LCUSCW",
-   "timezone": null,
-   "photo": "https://hub.carrara.is/people/aman.jpg",
-   "linkedin": null,
-   "url": "https://hub.carrara.is/people?person=aman%40carrara.is"
-  },
-  {
    "id": "aude",
    "name": "Aude Scheyer",
    "title": "SEO Consultant",
@@ -4622,17 +4612,6 @@
    "photo": "https://hub.carrara.is/people/aude.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=aude%40carrara.is"
-  },
-  {
-   "id": "lakhan",
-   "name": "Lakhan Bansal",
-   "title": "Contractor",
-   "email": "lakhan@carrara.is",
-   "slack": "U0BLAAUQJ4U",
-   "timezone": null,
-   "photo": "https://hub.carrara.is/people/lakhan.jpg",
-   "linkedin": null,
-   "url": "https://hub.carrara.is/people?person=lakhan%40carrara.is"
   },
   {
    "id": "manon",
@@ -4727,9 +4706,9 @@
    "name": "Angie de los Angeles Bortulé",
    "title": "Recruiter",
    "email": "angie@carrara.is",
-   "slack": null,
+   "slack": "U0CQ1KYTY3D",
    "timezone": null,
-   "photo": null,
+   "photo": "https://hub.carrara.is/people/angie.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=angie%40carrara.is"
   }
