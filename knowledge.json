@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-09",
+ "exported": "2026-12-10",
  "clients": [
   {
    "slug": "anthropic",
@@ -179,7 +179,7 @@
      "role": "Coordination, Ashby and network mining",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/Los_Angeles"
+     "timezone": "America/New_York"
     },
     {
      "name": "Giovanna Borgiotti",
@@ -360,7 +360,7 @@
      "role": "Recruiting",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/Los_Angeles"
+     "timezone": "America/New_York"
     }
    ],
    "workstreams": [
@@ -1394,7 +1394,7 @@
     },
     {
      "name": "Simon Viet",
-     "role": "Hertzcules engineering",
+     "role": "Hertzcules and transport platform engineering",
      "email": "simon.viet@carrara.is",
      "slack": "U0CA1D2924U",
      "timezone": null
@@ -1412,7 +1412,7 @@
     },
     {
      "title": "Vehicle transport platform",
-     "detail": "Shipper, carrier and driver tools for moving Hertz vehicles; API access is on staging, and the technical handover pack for Hertz's team is ready.",
+     "detail": "Shipper, carrier and driver tools for moving Hertz vehicles; API access is on staging, and a production setup is being readied for a Hertz team to pilot it internally.",
      "points": [
       "Customer portal for booking and tracking loads, with bulk order upload",
       "Load tendering, carrier alerts and customer invoicing through Stripe",
@@ -1439,7 +1439,7 @@
     }
    ],
    "channel": "c-hertz-external",
-   "updated": "2026-12-08",
+   "updated": "2026-12-10",
    "url": "https://hub.carrara.is/clients/hertz"
   },
   {
@@ -1483,7 +1483,7 @@
      "role": "Account lead",
      "email": "ben@carrara.is",
      "slack": "U099BBEJVA4",
-     "timezone": "America/Los_Angeles"
+     "timezone": "America/New_York"
     },
     {
      "name": "Nathan Peadon",
@@ -1797,7 +1797,7 @@
      "role": "Recruiting ops and tools",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/Los_Angeles"
+     "timezone": "America/New_York"
     },
     {
      "name": "Leonardo Lopes",
@@ -2212,6 +2212,13 @@
      "timezone": "Australia/Canberra"
     },
     {
+     "name": "Chiara Libertini",
+     "role": "Creative review and video production",
+     "email": "chiara@carrara.is",
+     "slack": "U0AKDG488U8",
+     "timezone": "America/Buenos_Aires"
+    },
+    {
      "name": "Katie Roe",
      "role": "Operating plan model",
      "email": "katie@carrara.is",
@@ -2245,16 +2252,16 @@
     },
     {
      "title": "Performance reporting",
-     "detail": "A report page goes to the client every week, and through the sale a paid update goes to the client's leadership twice a day.",
+     "detail": "A report page goes to the client every week, now with a reftag review on the same site; through the sale a paid update went to leadership twice a day.",
      "points": [
       "Weekly report web page with a read per channel and next steps",
       "Twice daily paid update for the client's leadership, with its own page on the report hub",
-      "Attribution model that splits store sales across ad channels"
+      "Attribution model that splits store sales across ad channels, plus a reftag review per ad"
      ]
     },
     {
      "title": "Creative refresh",
-     "detail": "New Eclipse video and static briefs are written in Atelier and reviewed in batches before production, and AI live action skits are in progress.",
+     "detail": "New Eclipse video and static briefs are written in Atelier and produced in batches; the client approved the first batch and the second is going into production.",
      "points": [
       "Keep, rework or pause call on every live ad, with briefs for new ones",
       "Motion video ads for Bee Eclipse and Bee Frontier, with Black Friday versions",
@@ -2280,7 +2287,7 @@
     }
    ],
    "channel": null,
-   "updated": "2026-12-03",
+   "updated": "2026-12-10",
    "url": "https://hub.carrara.is/clients/amazon"
   },
   {
@@ -2583,7 +2590,7 @@
      "role": "Pre-boarding support",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/Los_Angeles"
+     "timezone": "America/New_York"
     },
     {
      "name": "Kenna Meyerhoff",
@@ -3871,7 +3878,7 @@
    "title": "Operating Partner",
    "email": "ben@carrara.is",
    "slack": "U099BBEJVA4",
-   "timezone": "America/Los_Angeles",
+   "timezone": "America/New_York",
    "photo": "https://hub.carrara.is/people/ben.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=ben%40carrara.is"
@@ -4267,7 +4274,7 @@
    "title": "Talent Operations",
    "email": "maggie@carrara.is",
    "slack": "U0A88MMCL4T",
-   "timezone": "America/Los_Angeles",
+   "timezone": "America/New_York",
    "photo": "https://hub.carrara.is/people/maggie.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=maggie%40carrara.is"
