@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-10",
+ "exported": "2026-12-11",
  "clients": [
   {
    "slug": "anthropic",
@@ -471,7 +471,7 @@
    "workstreams": [
     {
      "title": "The Sphere Hotel",
-     "detail": "An Aussie pub pop-up in SF on Dec 11: the venue, style, type and teal color are set, merch is being ordered, and the signs, flags and step and repeats are in design.",
+     "detail": "An Aussie pub pop-up in SF on Dec 11; the designs are final, with flags over the pub and the menu updated for print.",
      "points": [
       "Event plan with the tasks, vendors and owners for the pub day",
       "Venue finder site with a shortlist, branding ideas and capacity per venue",
@@ -515,7 +515,7 @@
     }
    ],
    "channel": "c-sphere",
-   "updated": "2026-11-26",
+   "updated": "2026-12-11",
    "url": "https://hub.carrara.is/clients/sphere"
   },
   {
@@ -1412,7 +1412,7 @@
     },
     {
      "title": "Vehicle transport platform",
-     "detail": "Shipper, carrier and driver tools for moving Hertz vehicles; API access is on staging, and a production setup is being readied for a Hertz team to pilot it internally.",
+     "detail": "Shipper, carrier and driver tools for moving Hertz vehicles, now live in production with a space for a Hertz team's pilot.",
      "points": [
       "Customer portal for booking and tracking loads, with bulk order upload",
       "Load tendering, carrier alerts and customer invoicing through Stripe",
@@ -1439,7 +1439,7 @@
     }
    ],
    "channel": "c-hertz-external",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "url": "https://hub.carrara.is/clients/hertz"
   },
   {
