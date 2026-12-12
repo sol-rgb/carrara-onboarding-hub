@@ -1744,6 +1744,8 @@ a.client-row { text-decoration: none; color: inherit; }
               color var(--motion-tint-duration) var(--motion-tint-easing);
 }
 .pager__item--next { justify-content: flex-end; text-align: right; }
+/* the welcome's pager sits inside the 650 column of the cover, not under a page */
+.cover > .pager { width: 100%; margin-top: 0; }
 /* A page that is work rather than reading carries its own mark, under the
    content and over the pager. Full width, because it is the one thing this page
    asks of you; the pager under it is the way along, which is a different job. */
