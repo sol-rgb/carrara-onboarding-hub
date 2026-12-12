@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-11",
+ "exported": "2026-12-12",
  "clients": [
   {
    "slug": "anthropic",
@@ -471,7 +471,7 @@
    "workstreams": [
     {
      "title": "The Sphere Hotel",
-     "detail": "An Aussie pub pop-up in SF on Dec 11; the designs are final, with flags over the pub and the menu updated for print.",
+     "detail": "An Aussie pub pop-up in SF that ran on Dec 11, with our signs, flags, menu and merch designs.",
      "points": [
       "Event plan with the tasks, vendors and owners for the pub day",
       "Venue finder site with a shortlist, branding ideas and capacity per venue",
@@ -515,7 +515,7 @@
     }
    ],
    "channel": "c-sphere",
-   "updated": "2026-12-11",
+   "updated": "2026-12-12",
    "url": "https://hub.carrara.is/clients/sphere"
   },
   {
@@ -962,7 +962,7 @@
    "workstreams": [
     {
      "title": "Paid media",
-     "detail": "We work on Meta with cfo.ai's team, reading results each week and calling which ads to scale; a fractional CFO lead form campaign runs on Meta, LinkedIn ads are live for the webinar, and the X and pLTV tests are paused.",
+     "detail": "We work on Meta with cfo.ai's team, reading results each week and calling which ads to scale; a Google and LinkedIn paid plan is approved and being set up, and the X and pLTV tests are paused.",
      "points": [
       "Meta account restructured into scale, testing and retargeting campaigns",
       "Weekly call on which ads to keep, promote, remix or pause",
@@ -1007,7 +1007,7 @@
     }
    ],
    "channel": "c-cfo-ai",
-   "updated": "2026-12-08",
+   "updated": "2026-12-12",
    "url": "https://hub.carrara.is/clients/runway"
   },
   {
@@ -2732,7 +2732,7 @@
     },
     {
      "title": "Talent narrative",
-     "detail": "Narrative v2 is with the founders; the careers page has its new customer visual, and we're rewriting copy on LinkedIn, JDs and outreach.",
+     "detail": "The founder has reviewed the narrative and we're finishing it as the base for JDs, LinkedIn and outreach; the careers page is being matched to LiteLLM's Framer site.",
      "points": [
       "Narrative built from founder interviews and an intake survey",
       "Candidate one pager on the product, team and interview loop, sent in confirmation emails",
@@ -2741,7 +2741,7 @@
     }
    ],
    "channel": "c-litellm",
-   "updated": "2026-12-08",
+   "updated": "2026-12-12",
    "url": "https://hub.carrara.is/clients/litellm"
   },
   {
@@ -4500,17 +4500,6 @@
    "url": "https://hub.carrara.is/people?person=sophie%40carrara.is"
   },
   {
-   "id": "susan",
-   "name": "Susan Pradhan",
-   "title": "Fractional Controller",
-   "email": "susan.pradhan@carrara.is",
-   "slack": "U0B37QM5GTY",
-   "timezone": "America/Denver",
-   "photo": "https://hub.carrara.is/people/susan.jpg",
-   "linkedin": null,
-   "url": "https://hub.carrara.is/people?person=susan.pradhan%40carrara.is"
-  },
-  {
    "id": "tan",
    "name": "Tan Matthey",
    "title": "Operating Partner",
@@ -4718,6 +4707,17 @@
    "photo": "https://hub.carrara.is/people/angie.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=angie%40carrara.is"
+  },
+  {
+   "id": "georgina",
+   "name": "Georgina Voss",
+   "title": "Operating Partner",
+   "email": null,
+   "slack": null,
+   "timezone": null,
+   "photo": null,
+   "linkedin": null,
+   "url": "https://hub.carrara.is/people?person=georgina"
   }
  ]
 }
