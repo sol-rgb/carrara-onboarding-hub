@@ -28,6 +28,7 @@
     { id: 'business',  label: 'The business' },
     { id: 'clients',   label: 'Our clients' },
     { id: 'resources', label: 'Resources' },
+    { id: 'checklist', label: 'Your checklist' },
     { id: 'slack',     label: 'How we communicate' },
     { id: 'payroll',   label: 'Payroll' },
     { id: 'signature', label: 'Email signature' },
@@ -460,7 +461,7 @@
     if (el) el.classList.add('visible');
     if (SECTIONS.some(function (s) { return s.id === sec; })) mnav.value = sec;
     window.scrollTo(0, 0);
-    if (toTheList) { toTheList = false; if (sec === 'start') landOnList(); }
+    if (toTheList) { toTheList = false; if (sec === 'checklist') landOnList(); }
     if (sec === 'start') countUp();
     if (sec === 'templates') mountTemplates();
     /* The Top 5 form was mounted by the modal that carried it. It has a page of
@@ -488,15 +489,6 @@
   };
   function route() {
     var h = (location.hash || '#/start').replace('#/', '');
-    /* Old #/checklist links (emails, welcome.json, bookmarks) still land: they
-       open the hire's section with the checklist popped over it. replaceState
-       swaps the address without firing another hashchange. */
-    if (h === 'checklist') {
-      history.replaceState(null, '', location.pathname + location.search + '#/' + MO.SECTION_ID);
-      show(MO.SECTION_ID);
-      openChecklist();
-      return;
-    }
     closeChecklist();
     if (h.indexOf('client/') === 0) { showClientPage(h.slice(7)); return; }
     show(h);
@@ -570,7 +562,7 @@
      only shown or hidden here. */
   function topNav(root, sec) {
     var up = $('#page-up');
-    if (up) up.hidden = sec === 'start';
+    if (up) up.hidden = sec === 'start' || sec === 'checklist';
   }
   (function () {
     var up = $('#page-up');
@@ -622,7 +614,7 @@
          list, with the row crossing itself off -- which means its section has
          to be open when we get there. */
       openGroupOf(item.id);
-      location.hash = '#/start';
+      location.hash = '#/checklist';
       setTimeout(function () {
         var row = $('#cover-checklist .ck-row[data-id="' + item.id + '"]');
         if (row) row.scrollIntoView({ block: 'center', behavior: 'smooth' });
@@ -637,11 +629,35 @@
     root.appendChild(d);
   }
 
+  /* The walk begins on the welcome and ends on the checklist: Welcome, then the
+     pages of About Carrara in the list's order, then the list. The welcome is
+     not an item, so it is not in pagesOfSection -- it only needs its own way in,
+     which is this. */
+  function walkFirst() {
+    var grp = CHECKLIST.filter(function (g) { return g.read; })[0];
+    var pages = pagesOfSection(grp);
+    return pages.length ? pages[0].sec : '';
+  }
+  function welcomePager(root) {
+    var first = walkFirst();
+    var cover = root.querySelector('.cover');
+    if (!first || !cover) return;
+    var row = SECTIONS.filter(function (x) { return x.id === first; })[0];
+    var d = document.createElement('nav');
+    d.className = 'pager pager--welcome';
+    d.setAttribute('aria-label', 'Section');
+    d.innerHTML = '<span></span><a class="pager__item pager__item--next" href="#/' + first + '">'
+      + '<span class="pager__name">Next: ' + esc(row ? row.label : first) + '</span>'
+      + '<span data-icon="arrow-right" aria-hidden="true"></span></a>';
+    cover.appendChild(d);
+    if (window.Icons) Icons.draw(d);
+  }
+
   function nextNav(root, sec) {
     if (!root) return;
     var old = root.querySelector('.pager');
     if (old) old.parentNode.removeChild(old);
-    if (sec === 'start') return;
+    if (sec === 'start') { welcomePager(root); return; }
 
     var grp = sectionOfPage(sec);
     var pages = pagesOfSection(grp);
@@ -663,13 +679,14 @@
        returned from. The pager belongs to a section you read through. */
     if (!sectionIsARead(grp)) return;
 
-    var prev = at > 0 ? pages[at - 1] : null;
+    var prev = at > 0 ? pages[at - 1] : (sectionIsARead(grp) ? { sec: 'start' } : null);
     var next = at < pages.length - 1 ? pages[at + 1] : null;
     var d = document.createElement('nav');
     d.className = 'pager';
     d.setAttribute('aria-label', 'Section');
 
     function labelOf(id) {
+      if (id === 'start') return 'Welcome';
       var row = SECTIONS.filter(function (x) { return x.id === id; })[0];
       return row ? row.label : id;
     }
@@ -696,7 +713,7 @@
     } else if (chkMode === 'viewer') {
       /* Someone else's checklist: nothing here ticks, so the foot is only the
          way back to the list. */
-      right = '<a class="pager__item pager__item--done" href="#/start">'
+      right = '<a class="pager__item pager__item--done" href="#/checklist">'
         + '<span class="pager__name">Back to the checklist</span>'
         + '<span data-icon="arrow-right" aria-hidden="true"></span></a>';
     } else if (sectionIsARead(grp)) {
@@ -708,16 +725,20 @@
          a ticked row wears it on the list. A section half ticked still offers
          the door, because marking it completed is still a true thing to do. */
       var allDone = grp.items.every(function (it) { return !!chkState['k:' + it.id]; });
-      right = '<button type="button" class="pager__item pager__item--done'
-        + (allDone ? ' is-complete' : '') + '" id="section-done">'
-        + '<span data-icon="check" aria-hidden="true"></span>'
-        + '<span class="pager__name">'
-        + (allDone ? 'Completed' : 'Mark section as completed') + '</span></button>';
+      /* The walk ends on the list, so a section already ticked still has a way
+         on: the same Next every other page has, to the checklist. */
+      right = allDone
+        ? '<a class="pager__item pager__item--next" href="#/checklist">'
+          + '<span class="pager__name">Next: Your checklist</span>'
+          + '<span data-icon="arrow-right" aria-hidden="true"></span></a>'
+        : '<button type="button" class="pager__item pager__item--done" id="section-done">'
+          + '<span data-icon="check" aria-hidden="true"></span>'
+          + '<span class="pager__name">Mark section as completed</span></button>';
     } else {
       /* The last page of a section that is only PARTLY a reading. Reading it
          does not finish the section, so this closes the read and ticks nothing;
          the items are ticked on the list, deliberately, one at a time. */
-      right = '<a class="pager__item pager__item--done" href="#/start">'
+      right = '<a class="pager__item pager__item--done" href="#/checklist">'
         + '<span class="pager__name">Back to your checklist</span>'
         + '<span data-icon="arrow-right" aria-hidden="true"></span></a>';
     }
@@ -742,7 +763,7 @@
          section. The strike is armed for all of them at once: the list is where
          this lands, so this is a thing with someone watching. */
       var fresh = ids.filter(function (id) { return !chkState['k:' + id]; });
-      location.hash = '#/start';
+      location.hash = '#/checklist';
       setTimeout(function () {
         var first = $('#cover-checklist .ck-row[data-id="' + ids[0] + '"]');
         if (first) first.scrollIntoView({ block: 'center', behavior: 'smooth' });
