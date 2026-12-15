@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-12",
+ "exported": "2026-12-15",
  "clients": [
   {
    "slug": "anthropic",
@@ -179,7 +179,7 @@
      "role": "Coordination, Ashby and network mining",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/New_York"
+     "timezone": "America/Anchorage"
     },
     {
      "name": "Giovanna Borgiotti",
@@ -353,14 +353,14 @@
      "role": "Recruiting",
      "email": "arthur@carrara.is",
      "slack": "U04ARESMB1T",
-     "timezone": "America/New_York"
+     "timezone": "America/Denver"
     },
     {
      "name": "Maggie Stout",
      "role": "Recruiting",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/New_York"
+     "timezone": "America/Anchorage"
     }
    ],
    "workstreams": [
@@ -437,7 +437,7 @@
      "role": "Account lead",
      "email": "sophie@carrara.is",
      "slack": "U0B17CD5VKN",
-     "timezone": "America/Buenos_Aires"
+     "timezone": "America/Santiago"
     },
     {
      "name": "Sara Hennings",
@@ -630,7 +630,7 @@
     },
     {
      "title": "Raindrop OS",
-     "detail": "A recruiting OS on Ashby, live and in team testing; the Slack bot install doc is with Raindrop's team, along with answers on how the bot handles data.",
+     "detail": "A recruiting OS on Ashby, live and in team testing; Raindrop's team has installed the Slack app, and we're setting which channels it reads.",
      "points": [
       "Separate GTM and Eng views with week by week pacing, volume by stage and a calendar of calls",
       "Reads every Ashby source, req owner and department each hour, and the GTM tracker every four hours",
@@ -648,7 +648,7 @@
     }
    ],
    "channel": "c-raindrop",
-   "updated": "2026-11-10",
+   "updated": "2026-12-15",
    "url": "https://hub.carrara.is/clients/raindrop"
   },
   {
@@ -769,7 +769,7 @@
      "role": "Account lead",
      "email": "sophie@carrara.is",
      "slack": "U0B17CD5VKN",
-     "timezone": "America/Buenos_Aires"
+     "timezone": "America/Santiago"
     },
     {
      "name": "Tara O'Reilly",
@@ -810,7 +810,7 @@
    "workstreams": [
     {
      "title": "Hacker ski house",
-     "detail": "Planning a hacker ski house in Deer Valley; the application site is on a Grindr subdomain with the final legal and site copy, and the campaign assets are final.",
+     "detail": "Applications for a hacker ski house in Deer Valley are open on a Grindr subdomain, with social posts and a sticker drop promoting it.",
      "points": [
       "Task tracker, IT and legal asks, and an events hub site that holds the event plans",
       "Application site and form in Grindr's brand, with an applications sheet and candidate emails",
@@ -846,7 +846,7 @@
     }
    ],
    "channel": "p-grindr-talent-narrative",
-   "updated": "2026-12-09",
+   "updated": "2026-12-15",
    "url": "https://hub.carrara.is/clients/grindr"
   },
   {
@@ -928,7 +928,7 @@
      "role": "Account owner: analytics, research and page copy",
      "email": "reza@carrara.is",
      "slack": "U0A36DY8S5B",
-     "timezone": "America/Mazatlan"
+     "timezone": "America/New_York"
     },
     {
      "name": "Yanel Bottini",
@@ -962,11 +962,11 @@
    "workstreams": [
     {
      "title": "Paid media",
-     "detail": "We work on Meta with cfo.ai's team, reading results each week and calling which ads to scale; a Google and LinkedIn paid plan is approved and being set up, and the X and pLTV tests are paused.",
+     "detail": "We work on Meta with cfo.ai's team, reading results each week and calling which ads to scale; Google and LinkedIn campaigns are being built from an approved plan, and the X and pLTV tests are paused.",
      "points": [
       "Meta account restructured into scale, testing and retargeting campaigns",
       "Weekly call on which ads to keep, promote, remix or pause",
-      "X and Meta pLTV campaign tests, on hold until conversion tracking carries through"
+      "Google and LinkedIn campaign plan with structure, schedule and tracking from ad to booked call"
      ]
     },
     {
@@ -1007,7 +1007,7 @@
     }
    ],
    "channel": "c-cfo-ai",
-   "updated": "2026-12-12",
+   "updated": "2026-12-15",
    "url": "https://hub.carrara.is/clients/runway"
   },
   {
@@ -1490,7 +1490,7 @@
      "role": "Growth lead",
      "email": "nathan@carrara.is",
      "slack": "U0BHHPR030E",
-     "timezone": "America/New_York"
+     "timezone": "America/Los_Angeles"
     },
     {
      "name": "Sara Hennings",
@@ -1636,7 +1636,7 @@
      "role": "Paid",
      "email": "reza@carrara.is",
      "slack": "U0A36DY8S5B",
-     "timezone": "America/Mazatlan"
+     "timezone": "America/New_York"
     },
     {
      "name": "Katie Roe",
@@ -1797,7 +1797,7 @@
      "role": "Recruiting ops and tools",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/New_York"
+     "timezone": "America/Anchorage"
     },
     {
      "name": "Leonardo Lopes",
@@ -2202,7 +2202,7 @@
      "role": "Account owner, paid media lead",
      "email": "reza@carrara.is",
      "slack": "U0A36DY8S5B",
-     "timezone": "America/Mazatlan"
+     "timezone": "America/New_York"
     },
     {
      "name": "Heath Jamieson",
@@ -2590,7 +2590,7 @@
      "role": "Pre-boarding support",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/New_York"
+     "timezone": "America/Anchorage"
     },
     {
      "name": "Kenna Meyerhoff",
@@ -3517,7 +3517,7 @@
      "role": "Managing Partner",
      "email": "arthur@carrara.is",
      "slack": "U04ARESMB1T",
-     "timezone": "America/New_York"
+     "timezone": "America/Denver"
     },
     {
      "name": "Sam Blumenthal",
@@ -3845,7 +3845,7 @@
    "title": "Managing Partner",
    "email": "arthur@carrara.is",
    "slack": "U04ARESMB1T",
-   "timezone": "America/New_York",
+   "timezone": "America/Denver",
    "photo": "https://hub.carrara.is/people/arthur.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=arthur%40carrara.is"
@@ -4274,7 +4274,7 @@
    "title": "Talent Operations",
    "email": "maggie@carrara.is",
    "slack": "U0A88MMCL4T",
-   "timezone": "America/New_York",
+   "timezone": "America/Anchorage",
    "photo": "https://hub.carrara.is/people/maggie.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=maggie%40carrara.is"
@@ -4318,7 +4318,7 @@
    "title": "Operating Partner",
    "email": "nathan@carrara.is",
    "slack": "U0BHHPR030E",
-   "timezone": "America/New_York",
+   "timezone": "America/Los_Angeles",
    "photo": "https://hub.carrara.is/people/nathan.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=nathan%40carrara.is"
@@ -4362,7 +4362,7 @@
    "title": "GTM Partner",
    "email": "reza@carrara.is",
    "slack": "U0A36DY8S5B",
-   "timezone": "America/Mazatlan",
+   "timezone": "America/New_York",
    "photo": "https://hub.carrara.is/people/reza.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=reza%40carrara.is"
@@ -4461,7 +4461,7 @@
    "title": "Coordinator",
    "email": "shayne@carrara.is",
    "slack": "U0ATMC40UJZ",
-   "timezone": "America/Los_Angeles",
+   "timezone": "Asia/Chongqing",
    "photo": "https://hub.carrara.is/people/shayne.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=shayne%40carrara.is"
@@ -4494,7 +4494,7 @@
    "title": "GTM Partner",
    "email": "sophie@carrara.is",
    "slack": "U0B17CD5VKN",
-   "timezone": "America/Buenos_Aires",
+   "timezone": "America/Santiago",
    "photo": "https://hub.carrara.is/people/soph.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=sophie%40carrara.is"
@@ -4710,7 +4710,7 @@
   },
   {
    "id": "georgina",
-   "name": "Georgina Voss",
+   "name": "Georgie Voss",
    "title": "Operating Partner",
    "email": null,
    "slack": null,
