@@ -1,6 +1,6 @@
 {
  "source": "client-codex",
- "updated": "2026-12-07",
+ "updated": "2026-12-15",
  "clients": [
   {
    "name": "3i Members",
@@ -156,7 +156,8 @@
    "description": "",
    "work": [
     "Embedded recruiting",
-    "Marketing/Growth"
+    "Marketing/Growth",
+    "BizOps"
    ]
   },
   {
@@ -584,6 +585,13 @@
    ]
   },
   {
+   "name": "punctua",
+   "domain": "",
+   "lead": "",
+   "description": "",
+   "work": []
+  },
+  {
    "name": "Qase",
    "domain": "qase.io",
    "lead": "",
@@ -638,6 +646,16 @@
    "work": [
     "Talent Platform",
     "Embedded recruiting"
+   ]
+  },
+  {
+   "name": "Sequence Holdings",
+   "domain": "",
+   "lead": "Joe Penn",
+   "description": "",
+   "work": [
+    "Embedded recruiting",
+    "Talent Platform"
    ]
   },
   {

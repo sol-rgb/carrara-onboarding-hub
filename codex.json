@@ -1,6 +1,6 @@
 {
  "source": "notion-client-codex",
- "updated": "2026-12-07",
+ "updated": "2026-12-15",
  "clients": {
   "3i Members": {
    "status": "Paused",
@@ -310,10 +310,11 @@
    "docs": []
   },
   "Better": {
-   "status": "Paused",
+   "status": "Active",
    "projectTypes": [
     "Embedded recruiting",
-    "Marketing/Growth"
+    "Marketing/Growth",
+    "BizOps"
    ],
    "accountManagers": [
     "Arthur Matuszewski",
@@ -1270,6 +1271,18 @@
    "background": null,
    "docs": []
   },
+  "punctua": {
+   "status": "Archived",
+   "projectTypes": [],
+   "accountManagers": [],
+   "talentPartners": [],
+   "coordination": [],
+   "about": null,
+   "engagement": [],
+   "overview": {},
+   "background": null,
+   "docs": []
+  },
   "Qase": {
    "status": "Paused",
    "projectTypes": [],
@@ -1365,6 +1378,23 @@
    "engagement": [
     "Talent platform and embedded recruiting."
    ],
+   "overview": {},
+   "background": null,
+   "docs": []
+  },
+  "Sequence Holdings": {
+   "status": "Active",
+   "projectTypes": [
+    "Embedded recruiting",
+    "Talent Platform"
+   ],
+   "accountManagers": [
+    "Joe Penn"
+   ],
+   "talentPartners": [],
+   "coordination": [],
+   "about": null,
+   "engagement": [],
    "overview": {},
    "background": null,
    "docs": []

@@ -1,6 +1,6 @@
 {
  "source": "notion-team-directory",
- "updated": "2026-12-07",
+ "updated": "2026-12-15",
  "_partnerNote": "partner:true marks the firm's partner group, not the Talent Partner role. Edit here; the hero stat counts this flag.",
  "people": [
   {
@@ -646,7 +646,8 @@
     "Source Foundry",
     "LiteLLM",
     "ElevenLabs",
-    "Baba"
+    "Baba",
+    "Sequence Holdings"
    ],
    "answers": [],
    "partner": false
