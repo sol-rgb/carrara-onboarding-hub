@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-15",
+ "exported": "2026-12-16",
  "clients": [
   {
    "slug": "anthropic",
@@ -179,7 +179,7 @@
      "role": "Coordination, Ashby and network mining",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/Anchorage"
+     "timezone": "Asia/Chongqing"
     },
     {
      "name": "Giovanna Borgiotti",
@@ -339,7 +339,7 @@
      "role": "Hiring playbooks, enablement and agencies",
      "email": "mary@carrara.is",
      "slack": "U09E9QHNFDH",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Justin Colsky",
@@ -360,7 +360,7 @@
      "role": "Recruiting",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/Anchorage"
+     "timezone": "Asia/Chongqing"
     }
    ],
    "workstreams": [
@@ -437,7 +437,7 @@
      "role": "Account lead",
      "email": "sophie@carrara.is",
      "slack": "U0B17CD5VKN",
-     "timezone": "America/Santiago"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Sara Hennings",
@@ -576,7 +576,7 @@
      "role": "GTM sourcing, JDs, market maps and agencies",
      "email": "mary@carrara.is",
      "slack": "U09E9QHNFDH",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Pranav Mutatkar",
@@ -597,7 +597,7 @@
      "role": "Recruiting advice",
      "email": "joe@carrara.is",
      "slack": "U065ASSS339",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     }
    ],
    "workstreams": [
@@ -769,7 +769,7 @@
      "role": "Account lead",
      "email": "sophie@carrara.is",
      "slack": "U0B17CD5VKN",
-     "timezone": "America/Santiago"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Tara O'Reilly",
@@ -971,16 +971,16 @@
     },
     {
      "title": "Landing pages",
-     "detail": "Persona pages, pricing and an inspiration gallery are live on cfo.ai; the accounting firms page is approved, listicles, Founding Fractionals, compare pages and a nav and footer pass are in pull requests, and the fractional CFO page is in review.",
+     "detail": "Persona pages, pricing and an inspiration gallery are live on cfo.ai; paid versions of the finance teams and fractional CFO pages are going up, and more compare pages are in design.",
      "points": [
       "Persona pages, a pricing update and an inspiration gallery, shipped into cfo.ai's site",
-      "Onboarding call booking on the homepage, fractional CFO page and pricing",
+      "Onboarding call booking across the site, plus paid pages where it's the only action",
       "Four fractional CFO listicles, and twelve compare pages with every competitor claim sourced"
      ]
     },
     {
      "title": "Ad creative",
-     "detail": "Weekly creative batches from briefs, each aimed at one persona; creative review is moving onto Atelier, and creative and copy for the Finance Foundations event are done.",
+     "detail": "Weekly creative batches from briefs, each aimed at one persona, reviewed in Atelier; statics and motion videos for the Google and LinkedIn campaigns are in production.",
      "points": [
       "Weekly creative review site where the client signs off each batch",
       "Testimonial video ads cut from customer interviews, each with its own hook",
@@ -998,16 +998,16 @@
     },
     {
      "title": "Performance reporting",
-     "detail": "A live dashboard for Meta and Google plus a persona testing report; the dashboard in cfo.ai's product now also covers the weekly GTM standup numbers and site traffic.",
+     "detail": "A live dashboard for Meta and Google plus a persona testing report; a tracking audit from landing page to booked call set the fixes to make before Google and LinkedIn start.",
      "points": [
       "Real time performance dashboard for Meta and Google",
-      "Persona testing report on how each persona's ads and pages perform",
+      "Audit of tracking from landing page to booked call in HubSpot, with the fixes listed",
       "Fractional CFO and GTM dashboard in cfo.ai's product, with standup numbers and site traffic"
      ]
     }
    ],
    "channel": "c-cfo-ai",
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "url": "https://hub.carrara.is/clients/runway"
   },
   {
@@ -1043,7 +1043,7 @@
      "role": "Account lead",
      "email": "joe@carrara.is",
      "slack": "U065ASSS339",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Maddy West",
@@ -1219,7 +1219,7 @@
      "role": "Recruiting lead",
      "email": "joe@carrara.is",
      "slack": "U065ASSS339",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Sadiqeh Agah",
@@ -1483,7 +1483,7 @@
      "role": "Account lead",
      "email": "ben@carrara.is",
      "slack": "U099BBEJVA4",
-     "timezone": "America/New_York"
+     "timezone": "America/Los_Angeles"
     },
     {
      "name": "Nathan Peadon",
@@ -1702,14 +1702,14 @@
      "role": "Lead",
      "email": "joe@carrara.is",
      "slack": "U065ASSS339",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Mary Petrino",
      "role": "Events, outreach and pipeline reporting",
      "email": "mary@carrara.is",
      "slack": "U09E9QHNFDH",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Jenna Caminiti",
@@ -1797,7 +1797,7 @@
      "role": "Recruiting ops and tools",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/Anchorage"
+     "timezone": "Asia/Chongqing"
     },
     {
      "name": "Leonardo Lopes",
@@ -1825,7 +1825,7 @@
      "role": "Recruiter, marketing",
      "email": "greg@carrara.is",
      "slack": "U0B0QPZKDV2",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     },
     {
      "name": "Mackenzie Robinson",
@@ -2316,7 +2316,7 @@
      "role": "Lead",
      "email": "joe@carrara.is",
      "slack": "U065ASSS339",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     }
    ],
    "workstreams": [],
@@ -2353,7 +2353,7 @@
      "role": "Account lead",
      "email": "joe@carrara.is",
      "slack": "U065ASSS339",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Savannah Keener",
@@ -2590,7 +2590,7 @@
      "role": "Pre-boarding support",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "America/Anchorage"
+     "timezone": "Asia/Chongqing"
     },
     {
      "name": "Kenna Meyerhoff",
@@ -2664,7 +2664,7 @@
      "role": "Account lead",
      "email": "joe@carrara.is",
      "slack": "U065ASSS339",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Alicia Donenfeld",
@@ -2708,7 +2708,7 @@
      "detail": "Backend, performance testing, security and head of engineering searches run with LiteLLM's founders and agencies, sourcing from team networks, the founder's X network and YC founders.",
      "points": [
       "Published JDs, plus an agency brief and one pager so partner agencies pitch roles the same way",
-      "Deep research on engineers with public proof of work, now a weekly sourcing flow in LiteLLM OS",
+      "Deep research and team network mining in LiteLLM OS, with an outreach board per employee",
       "LinkedIn and email outreach sequences, deduped against past contacts and sent under a daily cap"
      ]
     },
@@ -2732,7 +2732,7 @@
     },
     {
      "title": "Talent narrative",
-     "detail": "The founder has reviewed the narrative and we're finishing it as the base for JDs, LinkedIn and outreach; the careers page is being matched to LiteLLM's Framer site.",
+     "detail": "The founder's notes are in the narrative and the copy assets for JDs, Ashby, LinkedIn and outreach, and the careers page is moving onto LiteLLM's Framer site.",
      "points": [
       "Narrative built from founder interviews and an intake survey",
       "Candidate one pager on the product, team and interview loop, sent in confirmation emails",
@@ -2741,7 +2741,7 @@
     }
    ],
    "channel": "c-litellm",
-   "updated": "2026-12-12",
+   "updated": "2026-12-16",
    "url": "https://hub.carrara.is/clients/litellm"
   },
   {
@@ -3140,7 +3140,7 @@
      "role": "Product Engineering recruiting",
      "email": "greg@carrara.is",
      "slack": "U0B0QPZKDV2",
-     "timezone": "America/Chicago"
+     "timezone": "America/New_York"
     },
     {
      "name": "Hallie Slamowitz",
@@ -3265,7 +3265,7 @@
      "role": "Partner",
      "email": "joe@carrara.is",
      "slack": "U065ASSS339",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Alicia Donenfeld",
@@ -3878,7 +3878,7 @@
    "title": "Operating Partner",
    "email": "ben@carrara.is",
    "slack": "U099BBEJVA4",
-   "timezone": "America/New_York",
+   "timezone": "America/Los_Angeles",
    "photo": "https://hub.carrara.is/people/ben.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=ben%40carrara.is"
@@ -4054,7 +4054,7 @@
    "title": "Talent Partner",
    "email": "greg@carrara.is",
    "slack": "U0B0QPZKDV2",
-   "timezone": "America/Chicago",
+   "timezone": "America/New_York",
    "photo": "https://hub.carrara.is/people/greg.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=greg%40carrara.is"
@@ -4131,7 +4131,7 @@
    "title": "Partner",
    "email": "joe@carrara.is",
    "slack": "U065ASSS339",
-   "timezone": "America/Los_Angeles",
+   "timezone": "Australia/Canberra",
    "photo": "https://hub.carrara.is/people/joe.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=joe%40carrara.is"
@@ -4274,7 +4274,7 @@
    "title": "Talent Operations",
    "email": "maggie@carrara.is",
    "slack": "U0A88MMCL4T",
-   "timezone": "America/Anchorage",
+   "timezone": "Asia/Chongqing",
    "photo": "https://hub.carrara.is/people/maggie.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=maggie%40carrara.is"
@@ -4285,7 +4285,7 @@
    "title": "Operations",
    "email": "margaux@carrara.is",
    "slack": "U0B6EK3H7GW",
-   "timezone": "Europe/Amsterdam",
+   "timezone": "Europe/Brussels",
    "photo": "https://hub.carrara.is/people/margaux.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=margaux%40carrara.is"
@@ -4296,7 +4296,7 @@
    "title": "Operating Partner",
    "email": "mary@carrara.is",
    "slack": "U09E9QHNFDH",
-   "timezone": "America/Los_Angeles",
+   "timezone": "Australia/Canberra",
    "photo": "https://hub.carrara.is/people/mary.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=mary%40carrara.is"
@@ -4461,7 +4461,7 @@
    "title": "Coordinator",
    "email": "shayne@carrara.is",
    "slack": "U0ATMC40UJZ",
-   "timezone": "Asia/Chongqing",
+   "timezone": "America/Los_Angeles",
    "photo": "https://hub.carrara.is/people/shayne.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=shayne%40carrara.is"
@@ -4494,7 +4494,7 @@
    "title": "GTM Partner",
    "email": "sophie@carrara.is",
    "slack": "U0B17CD5VKN",
-   "timezone": "America/Santiago",
+   "timezone": "Australia/Canberra",
    "photo": "https://hub.carrara.is/people/soph.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=sophie%40carrara.is"
