@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-16",
+ "exported": "2026-12-17",
  "clients": [
   {
    "slug": "anthropic",
@@ -962,25 +962,25 @@
    "workstreams": [
     {
      "title": "Paid media",
-     "detail": "We work on Meta with cfo.ai's team, reading results each week and calling which ads to scale; Google and LinkedIn campaigns are being built from an approved plan, and the X and pLTV tests are paused.",
+     "detail": "We work on Meta with cfo.ai's team, reading results each week and calling which ads to scale; the Google and LinkedIn campaigns have final ad copy, creative and tracking ready, and the X and pLTV tests are paused.",
      "points": [
       "Meta account restructured into scale, testing and retargeting campaigns",
       "Weekly call on which ads to keep, promote, remix or pause",
-      "Google and LinkedIn campaign plan with structure, schedule and tracking from ad to booked call"
+      "Google search ad copy written per ad group, with headlines tied to each group's keywords"
      ]
     },
     {
      "title": "Landing pages",
-     "detail": "Persona pages, pricing and an inspiration gallery are live on cfo.ai; paid versions of the finance teams and fractional CFO pages are going up, and more compare pages are in design.",
+     "detail": "Persona pages, pricing and an inspiration gallery are live on cfo.ai; paid copies of the homepage and finance teams pages are up, and Abacum and Mosaic compare pages are in review.",
      "points": [
       "Persona pages, a pricing update and an inspiration gallery, shipped into cfo.ai's site",
       "Onboarding call booking across the site, plus paid pages where it's the only action",
-      "Four fractional CFO listicles, and twelve compare pages with every competitor claim sourced"
+      "Four fractional CFO listicles, and compare pages with every competitor claim sourced"
      ]
     },
     {
      "title": "Ad creative",
-     "detail": "Weekly creative batches from briefs, each aimed at one persona, reviewed in Atelier; statics and motion videos for the Google and LinkedIn campaigns are in production.",
+     "detail": "Weekly creative batches from briefs, each aimed at one persona, reviewed in Atelier; the first statics and motion videos for the Google and LinkedIn campaigns are delivered.",
      "points": [
       "Weekly creative review site where the client signs off each batch",
       "Testimonial video ads cut from customer interviews, each with its own hook",
@@ -998,16 +998,16 @@
     },
     {
      "title": "Performance reporting",
-     "detail": "A live dashboard for Meta and Google plus a persona testing report; a tracking audit from landing page to booked call set the fixes to make before Google and LinkedIn start.",
+     "detail": "A live dashboard for Meta and Google plus a persona testing report; event tracking and attribution from the tracking audit are built and with cfo.ai's team to merge.",
      "points": [
       "Real time performance dashboard for Meta and Google",
-      "Audit of tracking from landing page to booked call in HubSpot, with the fixes listed",
+      "Tracking audit from landing page to booked call, with event tracking and attribution built from it",
       "Fractional CFO and GTM dashboard in cfo.ai's product, with standup numbers and site traffic"
      ]
     }
    ],
    "channel": "c-cfo-ai",
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "url": "https://hub.carrara.is/clients/runway"
   },
   {
@@ -1070,7 +1070,7 @@
    "workstreams": [
     {
      "title": "Engineering research",
-     "detail": "Research for new engineering profiles in the research hub, with pattern cards and a People view of starred leads; machinist research is the next priority.",
+     "detail": "Research for new engineering profiles in the research hub, with pattern cards and a People view of starred leads; machinist research is done and its outreach has started.",
      "points": [
       "Research hub of people, companies, labs and papers, with role scores and a search assistant",
       "Pattern cards on where people in the field trained and went, each linked to top tier people",
@@ -1115,7 +1115,7 @@
     }
    ],
    "channel": "c-source-foundry",
-   "updated": "2026-12-05",
+   "updated": "2026-12-17",
    "url": "https://hub.carrara.is/clients/source-foundry"
   },
   {
@@ -2714,7 +2714,7 @@
     },
     {
      "title": "Inbound review",
-     "detail": "Every inbound applicant is scored in LiteLLM OS on rubrics per role, and the founders review the shortlist one candidate at a time.",
+     "detail": "Every inbound applicant is scored in LiteLLM OS on rubrics per role that weight role fit and what they personally built, and the founders review the shortlist one candidate at a time.",
      "points": [
       "Scoring rubrics for backend and performance roles, built from calls, Slack and company info",
       "Founder yes or no review page with links for each candidate",
@@ -2741,7 +2741,7 @@
     }
    ],
    "channel": "c-litellm",
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "url": "https://hub.carrara.is/clients/litellm"
   },
   {
@@ -4461,7 +4461,7 @@
    "title": "Coordinator",
    "email": "shayne@carrara.is",
    "slack": "U0ATMC40UJZ",
-   "timezone": "America/Los_Angeles",
+   "timezone": "Asia/Chongqing",
    "photo": "https://hub.carrara.is/people/shayne.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=shayne%40carrara.is"
