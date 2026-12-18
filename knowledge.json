@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-17",
+ "exported": "2026-12-18",
  "clients": [
   {
    "slug": "anthropic",
@@ -962,7 +962,7 @@
    "workstreams": [
     {
      "title": "Paid media",
-     "detail": "We work on Meta with cfo.ai's team, reading results each week and calling which ads to scale; the Google and LinkedIn campaigns have final ad copy, creative and tracking ready, and the X and pLTV tests are paused.",
+     "detail": "We work on Meta with cfo.ai's team, reading results each week and calling which ads to scale; the Google and LinkedIn campaigns are built with final copy, creative and tested tracking, and the X and pLTV tests are paused.",
      "points": [
       "Meta account restructured into scale, testing and retargeting campaigns",
       "Weekly call on which ads to keep, promote, remix or pause",
@@ -971,7 +971,7 @@
     },
     {
      "title": "Landing pages",
-     "detail": "Persona pages, pricing and an inspiration gallery are live on cfo.ai; paid copies of the homepage and finance teams pages are up, and Abacum and Mosaic compare pages are in review.",
+     "detail": "Persona pages, pricing and an inspiration gallery are live on cfo.ai; paid copies of the homepage, fractional CFO, finance teams and compare pages are built and with cfo.ai's team to merge.",
      "points": [
       "Persona pages, a pricing update and an inspiration gallery, shipped into cfo.ai's site",
       "Onboarding call booking across the site, plus paid pages where it's the only action",
@@ -980,7 +980,7 @@
     },
     {
      "title": "Ad creative",
-     "detail": "Weekly creative batches from briefs, each aimed at one persona, reviewed in Atelier; the first statics and motion videos for the Google and LinkedIn campaigns are delivered.",
+     "detail": "Weekly creative batches from briefs, each aimed at one persona, reviewed in Atelier; the final statics and motion videos for the Google and LinkedIn campaigns are delivered.",
      "points": [
       "Weekly creative review site where the client signs off each batch",
       "Testimonial video ads cut from customer interviews, each with its own hook",
@@ -998,7 +998,7 @@
     },
     {
      "title": "Performance reporting",
-     "detail": "A live dashboard for Meta and Google plus a persona testing report; event tracking and attribution from the tracking audit are built and with cfo.ai's team to merge.",
+     "detail": "A live dashboard for Meta and Google plus a persona testing report; event tracking and attribution are tested end to end, with every landing page sending events to cfo.ai's tools.",
      "points": [
       "Real time performance dashboard for Meta and Google",
       "Tracking audit from landing page to booked call, with event tracking and attribution built from it",
@@ -1007,7 +1007,7 @@
     }
    ],
    "channel": "c-cfo-ai",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "url": "https://hub.carrara.is/clients/runway"
   },
   {
@@ -1511,7 +1511,7 @@
      "role": "Engineer, community app and weekend apps",
      "email": "ky@carrara.is",
      "slack": "U0BR1P7JMPT",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Pacific/Honolulu"
     },
     {
      "name": "Sam Wesley",
@@ -4219,7 +4219,7 @@
    "title": "Product Partner",
    "email": "ky@carrara.is",
    "slack": "U0BR1P7JMPT",
-   "timezone": "America/Los_Angeles",
+   "timezone": "Pacific/Honolulu",
    "photo": "https://hub.carrara.is/people/ky.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=ky%40carrara.is"
@@ -4461,7 +4461,7 @@
    "title": "Coordinator",
    "email": "shayne@carrara.is",
    "slack": "U0ATMC40UJZ",
-   "timezone": "Asia/Chongqing",
+   "timezone": "America/Los_Angeles",
    "photo": "https://hub.carrara.is/people/shayne.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=shayne%40carrara.is"
