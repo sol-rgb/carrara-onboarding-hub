@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-18",
+ "exported": "2026-12-19",
  "clients": [
   {
    "slug": "anthropic",
@@ -928,7 +928,7 @@
      "role": "Account owner: analytics, research and page copy",
      "email": "reza@carrara.is",
      "slack": "U0A36DY8S5B",
-     "timezone": "America/New_York"
+     "timezone": "America/Denver"
     },
     {
      "name": "Yanel Bottini",
@@ -962,16 +962,16 @@
    "workstreams": [
     {
      "title": "Paid media",
-     "detail": "We work on Meta with cfo.ai's team, reading results each week and calling which ads to scale; the Google and LinkedIn campaigns are built with final copy, creative and tested tracking, and the X and pLTV tests are paused.",
+     "detail": "We work on Meta with cfo.ai's team, reading results each week and calling which ads to scale; Google search and LinkedIn campaigns for booked onboarding calls are live, and the X and pLTV tests are paused.",
      "points": [
       "Meta account restructured into scale, testing and retargeting campaigns",
       "Weekly call on which ads to keep, promote, remix or pause",
-      "Google search ad copy written per ad group, with headlines tied to each group's keywords"
+      "Google search and LinkedIn campaigns with negative keyword lists and a running changelog"
      ]
     },
     {
      "title": "Landing pages",
-     "detail": "Persona pages, pricing and an inspiration gallery are live on cfo.ai; paid copies of the homepage, fractional CFO, finance teams and compare pages are built and with cfo.ai's team to merge.",
+     "detail": "Persona pages, pricing and an inspiration gallery are live on cfo.ai, as are paid homepage, fractional CFO and finance teams pages for the new campaigns; paid compare pages are with cfo.ai's team to merge.",
      "points": [
       "Persona pages, a pricing update and an inspiration gallery, shipped into cfo.ai's site",
       "Onboarding call booking across the site, plus paid pages where it's the only action",
@@ -998,7 +998,7 @@
     },
     {
      "title": "Performance reporting",
-     "detail": "A live dashboard for Meta and Google plus a persona testing report; event tracking and attribution are tested end to end, with every landing page sending events to cfo.ai's tools.",
+     "detail": "A live dashboard for Meta and Google plus a persona testing report; event tracking is tested end to end, and the Atelier dashboard is being reworked around booked calls for the new campaigns.",
      "points": [
       "Real time performance dashboard for Meta and Google",
       "Tracking audit from landing page to booked call, with event tracking and attribution built from it",
@@ -1007,7 +1007,7 @@
     }
    ],
    "channel": "c-cfo-ai",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "url": "https://hub.carrara.is/clients/runway"
   },
   {
@@ -1289,7 +1289,7 @@
     },
     {
      "title": "Role kickoffs and offers",
-     "detail": "A standard way to open each role and close each offer; grant operations, grants officer and accounting searches are live, with more roles being set up.",
+     "detail": "A standard way to open each role and close each offer; commercial counsel and data scientist roles are now posted, with interview books drafted for two more searches.",
      "points": [
       "Interview book template and panel kickoff deck for each new role",
       "Role kickoff and closeout checklists, from intake to unposting the role",
@@ -1298,7 +1298,7 @@
     }
    ],
    "channel": "c-oaif",
-   "updated": "2026-11-13",
+   "updated": "2026-12-19",
    "url": "https://hub.carrara.is/clients/oaif"
   },
   {
@@ -1483,7 +1483,7 @@
      "role": "Account lead",
      "email": "ben@carrara.is",
      "slack": "U099BBEJVA4",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Australia/Canberra"
     },
     {
      "name": "Nathan Peadon",
@@ -1636,7 +1636,7 @@
      "role": "Paid",
      "email": "reza@carrara.is",
      "slack": "U0A36DY8S5B",
-     "timezone": "America/New_York"
+     "timezone": "America/Denver"
     },
     {
      "name": "Katie Roe",
@@ -2202,7 +2202,7 @@
      "role": "Account owner, paid media lead",
      "email": "reza@carrara.is",
      "slack": "U0A36DY8S5B",
-     "timezone": "America/New_York"
+     "timezone": "America/Denver"
     },
     {
      "name": "Heath Jamieson",
@@ -2261,7 +2261,7 @@
     },
     {
      "title": "Creative refresh",
-     "detail": "New Eclipse video and static briefs are written in Atelier and produced in batches; the client approved the first batch and the second is going into production.",
+     "detail": "New Eclipse video and static briefs are written in Atelier and produced in weekly batches for the client's approval.",
      "points": [
       "Keep, rework or pause call on every live ad, with briefs for new ones",
       "Motion video ads for Bee Eclipse and Bee Frontier, with Black Friday versions",
@@ -2287,7 +2287,7 @@
     }
    ],
    "channel": null,
-   "updated": "2026-12-10",
+   "updated": "2026-12-19",
    "url": "https://hub.carrara.is/clients/amazon"
   },
   {
@@ -3157,6 +3157,13 @@
      "timezone": "America/New_York"
     },
     {
+     "name": "Katie Nguyen",
+     "role": "AE sourcing, outreach and phone screens",
+     "email": "katie.nguyen@carrara.is",
+     "slack": "U0A9W0XL7R8",
+     "timezone": "America/Los_Angeles"
+    },
+    {
      "name": "Hayley Samuels",
      "role": "Recruiting ops, Ashby and candidate dashboard",
      "email": "hayley.samuels@carrara.is",
@@ -3219,7 +3226,7 @@
     }
    ],
    "channel": "c-pace",
-   "updated": "2026-12-09",
+   "updated": "2026-12-19",
    "url": "https://hub.carrara.is/clients/pace"
   }
  ],
@@ -3878,7 +3885,7 @@
    "title": "Operating Partner",
    "email": "ben@carrara.is",
    "slack": "U099BBEJVA4",
-   "timezone": "America/Los_Angeles",
+   "timezone": "Australia/Canberra",
    "photo": "https://hub.carrara.is/people/ben.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=ben%40carrara.is"
@@ -4362,7 +4369,7 @@
    "title": "GTM Partner",
    "email": "reza@carrara.is",
    "slack": "U0A36DY8S5B",
-   "timezone": "America/New_York",
+   "timezone": "America/Denver",
    "photo": "https://hub.carrara.is/people/reza.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=reza%40carrara.is"
@@ -4461,7 +4468,7 @@
    "title": "Coordinator",
    "email": "shayne@carrara.is",
    "slack": "U0ATMC40UJZ",
-   "timezone": "America/Los_Angeles",
+   "timezone": "Asia/Chongqing",
    "photo": "https://hub.carrara.is/people/shayne.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=shayne%40carrara.is"
