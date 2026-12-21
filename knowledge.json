@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-19",
+ "exported": "2026-12-21",
  "clients": [
   {
    "slug": "anthropic",
@@ -50,7 +50,7 @@
      "role": "Platform Eng and Product sourcing",
      "email": "Alicia@carrara.is",
      "slack": "U07NL16P363",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Europe/Amsterdam"
     },
     {
      "name": "Jenna Caminiti",
@@ -165,7 +165,7 @@
      "role": "Lead and interim talent ops lead",
      "email": "Alicia@carrara.is",
      "slack": "U07NL16P363",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Europe/Amsterdam"
     },
     {
      "name": "Jenna Caminiti",
@@ -353,7 +353,7 @@
      "role": "Recruiting",
      "email": "arthur@carrara.is",
      "slack": "U04ARESMB1T",
-     "timezone": "America/Denver"
+     "timezone": "America/New_York"
     },
     {
      "name": "Maggie Stout",
@@ -1825,7 +1825,7 @@
      "role": "Recruiter, marketing",
      "email": "greg@carrara.is",
      "slack": "U0B0QPZKDV2",
-     "timezone": "America/New_York"
+     "timezone": "America/Chicago"
     },
     {
      "name": "Mackenzie Robinson",
@@ -1982,7 +1982,7 @@
      "role": "Recruiting coordination",
      "email": "tess@carrara.is",
      "slack": "U09BRJMBRD5",
-     "timezone": "Europe/London"
+     "timezone": "Europe/Amsterdam"
     },
     {
      "name": "Kelley Lantigua",
@@ -2346,7 +2346,7 @@
      "role": "Account lead",
      "email": "Alicia@carrara.is",
      "slack": "U07NL16P363",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Europe/Amsterdam"
     },
     {
      "name": "Joe Penn",
@@ -2671,7 +2671,7 @@
      "role": "Recruiting lead",
      "email": "Alicia@carrara.is",
      "slack": "U07NL16P363",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Europe/Amsterdam"
     },
     {
      "name": "Hayley Samuels",
@@ -2910,7 +2910,7 @@
      "role": "Lead and interim talent ops lead",
      "email": "Alicia@carrara.is",
      "slack": "U07NL16P363",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Europe/Amsterdam"
     },
     {
      "name": "Jenna Caminiti",
@@ -2924,7 +2924,7 @@
      "role": "Work trials",
      "email": "tess@carrara.is",
      "slack": "U09BRJMBRD5",
-     "timezone": "Europe/London"
+     "timezone": "Europe/Amsterdam"
     },
     {
      "name": "Katie Nguyen",
@@ -3140,7 +3140,7 @@
      "role": "Product Engineering recruiting",
      "email": "greg@carrara.is",
      "slack": "U0B0QPZKDV2",
-     "timezone": "America/New_York"
+     "timezone": "America/Chicago"
     },
     {
      "name": "Hallie Slamowitz",
@@ -3279,7 +3279,7 @@
      "role": "Partner",
      "email": "Alicia@carrara.is",
      "slack": "U07NL16P363",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Europe/Amsterdam"
     },
     {
      "name": "Brandon Taleisnik",
@@ -3524,7 +3524,7 @@
      "role": "Managing Partner",
      "email": "arthur@carrara.is",
      "slack": "U04ARESMB1T",
-     "timezone": "America/Denver"
+     "timezone": "America/New_York"
     },
     {
      "name": "Sam Blumenthal",
@@ -3808,7 +3808,7 @@
    "title": "Partner",
    "email": "Alicia@carrara.is",
    "slack": "U07NL16P363",
-   "timezone": "America/Los_Angeles",
+   "timezone": "Europe/Amsterdam",
    "photo": "https://hub.carrara.is/people/alicia.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=Alicia%40carrara.is"
@@ -3852,7 +3852,7 @@
    "title": "Managing Partner",
    "email": "arthur@carrara.is",
    "slack": "U04ARESMB1T",
-   "timezone": "America/Denver",
+   "timezone": "America/New_York",
    "photo": "https://hub.carrara.is/people/arthur.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=arthur%40carrara.is"
@@ -4061,7 +4061,7 @@
    "title": "Talent Partner",
    "email": "greg@carrara.is",
    "slack": "U0B0QPZKDV2",
-   "timezone": "America/New_York",
+   "timezone": "America/Chicago",
    "photo": "https://hub.carrara.is/people/greg.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=greg%40carrara.is"
@@ -4468,7 +4468,7 @@
    "title": "Coordinator",
    "email": "shayne@carrara.is",
    "slack": "U0ATMC40UJZ",
-   "timezone": "Asia/Chongqing",
+   "timezone": "America/Los_Angeles",
    "photo": "https://hub.carrara.is/people/shayne.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=shayne%40carrara.is"
@@ -4545,7 +4545,7 @@
    "title": "Talent Operations",
    "email": "tess@carrara.is",
    "slack": "U09BRJMBRD5",
-   "timezone": "Europe/London",
+   "timezone": "Europe/Amsterdam",
    "photo": "https://hub.carrara.is/people/tess.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=tess%40carrara.is"
