@@ -1,6 +1,6 @@
 {
  "source": "notion-team-directory",
- "updated": "2026-12-15",
+ "updated": "2026-12-21",
  "_partnerNote": "partner:true marks the firm's partner group, not the Talent Partner role. Edit here; the hero stat counts this flag.",
  "people": [
   {
@@ -216,7 +216,8 @@
     "Runlayer",
     "Forus",
     "Anthropic",
-    "Pace"
+    "Pace",
+    "ElevenLabs"
    ],
    "answers": [],
    "partner": false
@@ -645,7 +646,6 @@
     "Exponential Energy",
     "Source Foundry",
     "LiteLLM",
-    "ElevenLabs",
     "Baba",
     "Sequence Holdings"
    ],
