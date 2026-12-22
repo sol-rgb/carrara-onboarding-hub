@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-21",
+ "exported": "2026-12-22",
  "clients": [
   {
    "slug": "anthropic",
@@ -2480,7 +2480,7 @@
     },
     {
      "title": "Plan documents",
-     "detail": "The full set of plan documents is with Riviera's leaders for comments, with fine print questions being closed out.",
+     "detail": "Final PDFs of the plan documents are being finished with Riviera's team.",
      "points": [
       "A plan document and fine print for each level and region",
       "Sr Principal plan doc used as the model for the other levels"
@@ -2514,7 +2514,7 @@
     }
    ],
    "channel": null,
-   "updated": "2026-11-17",
+   "updated": "2026-12-22",
    "url": "https://hub.carrara.is/clients/riviera-partners"
   },
   {
