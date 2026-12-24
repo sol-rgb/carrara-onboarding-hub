@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-23",
+ "exported": "2026-12-24",
  "clients": [
   {
    "slug": "anthropic",
@@ -50,7 +50,7 @@
      "role": "Platform Eng and Product sourcing",
      "email": "Alicia@carrara.is",
      "slack": "U07NL16P363",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Europe/Amsterdam"
     },
     {
      "name": "Jenna Caminiti",
@@ -165,7 +165,7 @@
      "role": "Lead and interim talent ops lead",
      "email": "Alicia@carrara.is",
      "slack": "U07NL16P363",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Europe/Amsterdam"
     },
     {
      "name": "Jenna Caminiti",
@@ -548,7 +548,7 @@
      "role": "Recruiting lead, GTM",
      "email": "catherine@carrara.is",
      "slack": "U0A09PCP63V",
-     "timezone": "America/New_York"
+     "timezone": "America/Sao_Paulo"
     },
     {
      "name": "Gonz Sanchez",
@@ -1205,7 +1205,7 @@
      "role": "Client lead",
      "email": "catherine@carrara.is",
      "slack": "U0A09PCP63V",
-     "timezone": "America/New_York"
+     "timezone": "America/Sao_Paulo"
     },
     {
      "name": "Emily Kasper",
@@ -1933,7 +1933,7 @@
      "role": "Partner and account lead",
      "email": "bec@carrara.is",
      "slack": "U0BTYH2PH8E",
-     "timezone": "America/New_York"
+     "timezone": "America/Denver"
     },
     {
      "name": "Brandon Taleisnik",
@@ -2075,7 +2075,7 @@
      "role": "Co-owner, recruiting lead",
      "email": "bec@carrara.is",
      "slack": "U0BTYH2PH8E",
-     "timezone": "America/New_York"
+     "timezone": "America/Denver"
     },
     {
      "name": "Tina Khoury",
@@ -2346,7 +2346,7 @@
      "role": "Account lead",
      "email": "Alicia@carrara.is",
      "slack": "U07NL16P363",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Europe/Amsterdam"
     },
     {
      "name": "Joe Penn",
@@ -2475,7 +2475,7 @@
      "points": [
       "Unit economics calculator with pay scenarios per search",
       "Final review deck: US design, EMEA and APAC approach and a sample rollout pack",
-      "2027 capacity model that tests team capacity by region"
+      "2027 operating model simulator with a guided tour and an actuals input"
      ]
     },
     {
@@ -2514,7 +2514,7 @@
     }
    ],
    "channel": null,
-   "updated": "2026-12-22",
+   "updated": "2026-12-24",
    "url": "https://hub.carrara.is/clients/riviera-partners"
   },
   {
@@ -2671,7 +2671,7 @@
      "role": "Recruiting lead",
      "email": "Alicia@carrara.is",
      "slack": "U07NL16P363",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Europe/Amsterdam"
     },
     {
      "name": "Hayley Samuels",
@@ -2910,7 +2910,7 @@
      "role": "Lead and interim talent ops lead",
      "email": "Alicia@carrara.is",
      "slack": "U07NL16P363",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Europe/Amsterdam"
     },
     {
      "name": "Jenna Caminiti",
@@ -3133,7 +3133,7 @@
      "role": "Talent platform, agencies and Pace Talent OS",
      "email": "catherine@carrara.is",
      "slack": "U0A09PCP63V",
-     "timezone": "America/New_York"
+     "timezone": "America/Sao_Paulo"
     },
     {
      "name": "Greg Troxell",
@@ -3279,7 +3279,7 @@
      "role": "Partner",
      "email": "Alicia@carrara.is",
      "slack": "U07NL16P363",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Europe/Amsterdam"
     },
     {
      "name": "Brandon Taleisnik",
@@ -3808,7 +3808,7 @@
    "title": "Partner",
    "email": "Alicia@carrara.is",
    "slack": "U07NL16P363",
-   "timezone": "America/Los_Angeles",
+   "timezone": "Europe/Amsterdam",
    "photo": "https://hub.carrara.is/people/alicia.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=Alicia%40carrara.is"
@@ -3874,7 +3874,7 @@
    "title": "Partner",
    "email": "bec@carrara.is",
    "slack": "U0BTYH2PH8E",
-   "timezone": "America/New_York",
+   "timezone": "America/Denver",
    "photo": "https://hub.carrara.is/people/bec.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=bec%40carrara.is"
@@ -3940,7 +3940,7 @@
    "title": "Operating Partner",
    "email": "catherine@carrara.is",
    "slack": "U0A09PCP63V",
-   "timezone": "America/New_York",
+   "timezone": "America/Sao_Paulo",
    "photo": "https://hub.carrara.is/people/catherine.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=catherine%40carrara.is"
