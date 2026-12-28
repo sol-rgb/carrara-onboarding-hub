@@ -1,7 +1,7 @@
 {
  "source": "carrara-knowledge-hub",
  "hub": "https://hub.carrara.is",
- "exported": "2026-12-24",
+ "exported": "2026-12-28",
  "clients": [
   {
    "slug": "anthropic",
@@ -179,7 +179,7 @@
      "role": "Coordination, Ashby and network mining",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "Asia/Chongqing"
+     "timezone": "Asia/Bangkok"
     },
     {
      "name": "Giovanna Borgiotti",
@@ -339,7 +339,7 @@
      "role": "Hiring playbooks, enablement and agencies",
      "email": "mary@carrara.is",
      "slack": "U09E9QHNFDH",
-     "timezone": "Australia/Canberra"
+     "timezone": "Asia/Bangkok"
     },
     {
      "name": "Justin Colsky",
@@ -353,14 +353,14 @@
      "role": "Recruiting",
      "email": "arthur@carrara.is",
      "slack": "U04ARESMB1T",
-     "timezone": "America/New_York"
+     "timezone": "Asia/Chongqing"
     },
     {
      "name": "Maggie Stout",
      "role": "Recruiting",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "Asia/Chongqing"
+     "timezone": "Asia/Bangkok"
     }
    ],
    "workstreams": [
@@ -576,7 +576,7 @@
      "role": "GTM sourcing, JDs, market maps and agencies",
      "email": "mary@carrara.is",
      "slack": "U09E9QHNFDH",
-     "timezone": "Australia/Canberra"
+     "timezone": "Asia/Bangkok"
     },
     {
      "name": "Pranav Mutatkar",
@@ -1348,7 +1348,7 @@
      "role": "Dealer Direct lead",
      "email": "tan@carrara.is",
      "slack": "U0BG4SC977H",
-     "timezone": "Asia/Tokyo"
+     "timezone": "Asia/Bangkok"
     },
     {
      "name": "Enzo Budasoff",
@@ -1490,7 +1490,7 @@
      "role": "Growth lead",
      "email": "nathan@carrara.is",
      "slack": "U0BHHPR030E",
-     "timezone": "America/Los_Angeles"
+     "timezone": "Pacific/Honolulu"
     },
     {
      "name": "Sara Hennings",
@@ -1709,7 +1709,7 @@
      "role": "Events, outreach and pipeline reporting",
      "email": "mary@carrara.is",
      "slack": "U09E9QHNFDH",
-     "timezone": "Australia/Canberra"
+     "timezone": "Asia/Bangkok"
     },
     {
      "name": "Jenna Caminiti",
@@ -1797,7 +1797,7 @@
      "role": "Recruiting ops and tools",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "Asia/Chongqing"
+     "timezone": "Asia/Bangkok"
     },
     {
      "name": "Leonardo Lopes",
@@ -2590,7 +2590,7 @@
      "role": "Pre-boarding support",
      "email": "maggie@carrara.is",
      "slack": "U0A88MMCL4T",
-     "timezone": "Asia/Chongqing"
+     "timezone": "Asia/Bangkok"
     },
     {
      "name": "Kenna Meyerhoff",
@@ -3524,7 +3524,7 @@
      "role": "Managing Partner",
      "email": "arthur@carrara.is",
      "slack": "U04ARESMB1T",
-     "timezone": "America/New_York"
+     "timezone": "Asia/Chongqing"
     },
     {
      "name": "Sam Blumenthal",
@@ -3852,7 +3852,7 @@
    "title": "Managing Partner",
    "email": "arthur@carrara.is",
    "slack": "U04ARESMB1T",
-   "timezone": "America/New_York",
+   "timezone": "Asia/Chongqing",
    "photo": "https://hub.carrara.is/people/arthur.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=arthur%40carrara.is"
@@ -4281,7 +4281,7 @@
    "title": "Talent Operations",
    "email": "maggie@carrara.is",
    "slack": "U0A88MMCL4T",
-   "timezone": "Asia/Chongqing",
+   "timezone": "Asia/Bangkok",
    "photo": "https://hub.carrara.is/people/maggie.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=maggie%40carrara.is"
@@ -4303,7 +4303,7 @@
    "title": "Operating Partner",
    "email": "mary@carrara.is",
    "slack": "U09E9QHNFDH",
-   "timezone": "Australia/Canberra",
+   "timezone": "Asia/Bangkok",
    "photo": "https://hub.carrara.is/people/mary.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=mary%40carrara.is"
@@ -4325,7 +4325,7 @@
    "title": "Operating Partner",
    "email": "nathan@carrara.is",
    "slack": "U0BHHPR030E",
-   "timezone": "America/Los_Angeles",
+   "timezone": "Pacific/Honolulu",
    "photo": "https://hub.carrara.is/people/nathan.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=nathan%40carrara.is"
@@ -4512,7 +4512,7 @@
    "title": "Operating Partner",
    "email": "tan@carrara.is",
    "slack": "U0BG4SC977H",
-   "timezone": "Asia/Tokyo",
+   "timezone": "Asia/Bangkok",
    "photo": "https://hub.carrara.is/people/tan.jpg",
    "linkedin": null,
    "url": "https://hub.carrara.is/people?person=tan%40carrara.is"
